@@ -74,7 +74,7 @@ function write(rel, content) {
 
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT);
-fs.copyFileSync(path.join(__dirname, "public", "style.css"), path.join(OUT, "style.css"));
+for (const f of fs.readdirSync(path.join(__dirname, "public"))) fs.copyFileSync(path.join(__dirname, "public", f), path.join(OUT, f));
 write(".nojekyll", "");
 
 // Inicio
