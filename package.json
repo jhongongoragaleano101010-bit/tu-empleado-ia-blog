@@ -1,0 +1,16 @@
+{
+  "name": "tu-empleado-ia-blog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Blog SEO de Tu Empleado IA: prompts e inteligencia artificial para negocios",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "marked": "^12.0.2"
+  }
+}
