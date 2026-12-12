@@ -2,9 +2,9 @@
 
 Blog en español (Colombia) sobre prompts e inteligencia artificial para dueños de negocio. Su objetivo es atraer tráfico orgánico de Google y llevarlo al WhatsApp donde se vende el PDF "Tu Empleado IA – 100 prompts para vender más con ChatGPT" ($19.900 COP).
 
-- `server.js` sirve el sitio (Node, sin paso de build). Railway lo despliega solo con cada push a `main`.
+- `build.js` genera el sitio estático en `dist/`. GitHub Actions (`.github/workflows/deploy.yml`) lo publica en GitHub Pages con cada push a `main`.
 - Los artículos son archivos Markdown en `posts/`. Agregar un archivo = publicar un artículo.
-- El botón de WhatsApp, el CTA y AdSense salen de variables de entorno (`WHATSAPP_NUMBER`, `SITE_URL`, `ADSENSE_CLIENT`, `ADS_TXT`). No escribas números ni IDs en el código.
+- El botón de WhatsApp, el CTA y AdSense salen de `config.json`. No escribas números ni IDs en el código ni en los artículos.
 
 ## Cómo publicar el artículo del día
 
@@ -29,5 +29,5 @@ keywords: palabra clave principal, secundaria, secundaria
 (contenido en Markdown)
 ```
 
-5. **Verificar:** `node -e "require('./server.js')"` no es necesario; basta con revisar que el frontmatter abre y cierra con `---` y que el slug no existe ya.
+5. **Verificar:** corre `npm install` (si hace falta) y `node build.js`; debe terminar sin errores y contar el artículo nuevo.
 6. **Publicar:** `git add posts/ && git commit -m "Artículo: <título>" && git push origin main`.
