@@ -1,33 +1,98 @@
-# Tu Empleado IA – blog SEO automático
+# Tu Empleado IA – blog SEO + guías PDF automáticas
 
-Blog en español (Colombia) sobre prompts e inteligencia artificial para dueños de negocio. Su objetivo es atraer tráfico orgánico de Google y llevarlo al WhatsApp donde se vende el PDF "Tu Empleado IA – 100 prompts para vender más con ChatGPT" ($19.900 COP).
+Blog en español (Colombia) que atrae tráfico orgánico de Google y lo lleva al WhatsApp del bot de Jhon (310), donde se venden guías en PDF que se pagan por Nequi y se entregan con un link de Google Drive.
 
-- `build.js` genera el sitio estático en `dist/`. GitHub Actions (`.github/workflows/deploy.yml`) lo publica en GitHub Pages con cada push a `main`.
+- `build.js` genera el sitio estático en `dist/`. GitHub Actions (`.github/workflows/deploy.yml`) lo publica en GitHub Pages con cada push a `main`. Sitio: https://jhongongoragaleano101010-bit.github.io/tu-empleado-ia-blog/
 - Los artículos son archivos Markdown en `posts/`. Agregar un archivo = publicar un artículo.
-- El botón de WhatsApp, el CTA y AdSense salen de `config.json`. No escribas números ni IDs en el código ni en los artículos.
+- El WhatsApp, el CTA y AdSense salen de `config.json`. No escribas números ni IDs en el código ni en los artículos.
+- `tools/generar_pdf.py` genera las guías PDF con el diseño de la marca a partir de un JSON (el formato está al inicio del archivo).
+- `investigacion/tendencias.md`: registro diario de búsquedas con intención de compra.
+- `investigacion/catalogo.json`: lista pública de guías ya creadas (sin links de Drive).
+- **Este repositorio es PÚBLICO.** Nunca guardes aquí los PDF, el JSON de su contenido ni los links de Drive. Los PDF se generan en `/home/claude/pdfs/` (fuera del repositorio).
 
-## Cómo publicar el artículo del día
+Hay dos tareas programadas. Cada una dice al inicio cuál le toca.
 
-1. **Elegir el tema con datos reales.** Revisa qué se está buscando en Colombia sobre IA, ChatGPT, prompts e inteligencia artificial para negocios y emprendedores (Google Trends: consultas relacionadas y en aumento, geo=CO; y búsquedas web de lo que la gente pregunta). Elige UNA palabra clave con intención clara (ej. "prompts para Instagram", "cómo usar ChatGPT para vender", "IA para restaurantes").
-2. **No repetir.** Lee los títulos y `keywords` de todos los archivos en `posts/`. Si la palabra clave ya está cubierta, elige otra.
-3. **Escribir el artículo** (900–1.500 palabras):
-   - Útil de verdad: cada artículo trae prompts concretos dentro de bloques de código (```) listos para copiar, con [corchetes] para los datos del lector, y ejemplos reales de negocios colombianos.
+---
+
+## TAREA DIARIA: investigar tendencias + 1 artículo
+
+### A. Investigar tendencias (siempre, antes del artículo)
+
+1. Busca qué está buscando la gente en Colombia que **se pueda vender como guía PDF de $9.900 a $19.900**: Google Trends (geo=CO; "Tendencias actuales" y Explorar con consultas relacionadas y en aumento) y búsquedas web de preguntas reales ("cómo…", "plantilla…", "recetas para vender…", "requisitos para…", "ideas de negocio…").
+2. **Sí sirve** (intención de compra, problema concreto, dinero, trabajo o tiempo en juego): recetas o productos para vender, emprendimientos desde casa, plantillas (Excel, cotizaciones, inventarios, contratos simples de servicios), conseguir trabajo, aprender una habilidad práctica (inglés básico para trabajo, Excel, Canva, IA), organizar finanzas personales básicas, preparar una temporada (Navidad, regreso a clases, Día de la Madre), manualidades para vender, cuidados del hogar o mascotas sin temas médicos.
+3. **No sirve, descártalo**: noticias, famosos, fútbol y deportes, farándula, política, elecciones, lotería y apuestas, crimen, salud, medicamentos, dietas o bajar de peso, asesoría legal o tributaria (declaración de renta, demandas), inversiones o cripto, trámites cuyas reglas cambian seguido, y cualquier cosa que no se pueda enseñar con un PDF.
+4. Agrega 3 a 8 filas nuevas a la tabla de `investigacion/tendencias.md` (fecha de hoy, búsqueda, señal concreta que viste, por qué se vende). No repitas filas que ya estén.
+
+### B. Publicar el artículo del día
+
+1. Elige UNA palabra clave con intención clara, relacionada con IA, ChatGPT, prompts para negocios o con un tema vendible del registro. Revisa títulos y `keywords` de `posts/` para no repetir.
+2. Escribe el artículo (900–1.500 palabras):
+   - Útil de verdad: pasos concretos, ejemplos de negocios colombianos y, si el tema es IA, prompts en bloques de código con [corchetes].
    - Título con la palabra clave al inicio, máximo ~65 caracteres. `description` de 140–160 caracteres.
-   - Usa `##` para secciones (mínimo 4) y `###` para subsecciones. No uses `#` (el título ya es H1).
-   - Español de Colombia, tuteo, frases cortas, sin relleno ni promesas exageradas. No inventes cifras ni estudios.
-   - Termina con un cierre práctico ("empieza hoy con…"). No menciones el PDF ni su precio en el texto: el CTA se inserta solo.
-4. **Formato del archivo:** `posts/<slug>.md`, slug en minúsculas con guiones y sin tildes.
+   - `##` para secciones (mínimo 4) y `###` para subsecciones. No uses `#`.
+   - Español de Colombia, tuteo, frases cortas, sin relleno. No inventes cifras, estudios ni precios: si das un dato, sácalo de una búsqueda de hoy.
+   - Termina con un cierre práctico. No menciones productos ni precios: el CTA se inserta solo.
+3. Formato: `posts/<slug>.md` (minúsculas, guiones, sin tildes):
 
 ```
 ---
 title: ...
 description: ...
-date: AAAA-MM-DD   (fecha de hoy, zona America/Bogota)
-keywords: palabra clave principal, secundaria, secundaria
+date: AAAA-MM-DD   (hoy, zona America/Bogota)
+keywords: principal, secundaria, secundaria
 ---
-
-(contenido en Markdown)
 ```
 
-5. **Verificar:** corre `npm install` (si hace falta) y `node build.js`; debe terminar sin errores y contar el artículo nuevo.
-6. **Publicar:** `git add posts/ && git commit -m "Artículo: <título>" && git push origin main`.
+4. Verifica: `npm install` (si hace falta) y `node build.js` sin errores.
+5. Publica: `git add posts/ investigacion/ && git commit -m "Artículo: <título>" && git push origin main`.
+
+---
+
+## TAREA CADA 3 DÍAS: 3 guías PDF + productos del bot + SEO
+
+### 1. Elegir 3 temas
+- Lee `investigacion/tendencias.md` y `investigacion/catalogo.json`. Elige los 3 temas con más señal de búsqueda e intención de compra que **no** estén en el catálogo. Mejor si son distintos entre sí (no 3 de recetas).
+- Aplica las mismas reglas de "sí sirve / no sirve" de la tarea diaria.
+- Para cada uno define: `nombre` corto y claro (máximo 45 caracteres, será el nombre del producto y debe ser único), público, promesa (qué resuelve en 1–2 frases) y precio: $9.900 (guía corta o tema básico), $14.900 (normal) o $19.900 (muy completa o con plantillas listas).
+
+### 2. Investigar y escribir cada guía
+- Investiga cada tema con búsquedas web de hoy. Todo dato (precios de insumos, requisitos, pasos) debe venir de una fuente; si no lo encuentras, no lo pongas o pon un rango claro y di "verifica el precio en tu zona".
+- Escribe el contenido como JSON con el formato de `tools/generar_pdf.py`. Mínimo: `intro` con pasos, **5 a 8 secciones**, y en total **14 a 30 páginas**. Debe valer lo que cuesta: pasos concretos, tablas de costos o comparación, listas de chequeo, plantillas de mensajes, errores comunes, y cuando aplique prompts de IA para ahorrar trabajo. Nada de relleno ni frases genéricas.
+- Guarda el JSON y el PDF en `/home/claude/pdfs/` (NUNCA dentro del repositorio):
+  `python3 tools/generar_pdf.py /home/claude/pdfs/<slug>.json /home/claude/pdfs/<slug>.pdf`
+- Revisa cada PDF: número de páginas (14–30) y mira la portada y 2 páginas internas como imagen (`pdftoppm -r 40 -png -f 1 -l 3`). Corrige textos cortados o páginas vacías antes de seguir.
+
+### 3. Subir a Google Drive (conector Google Drive)
+- Carpeta destino: `16RIa0ZGOvfd1FPU9SNJKDn5YOvVUPzuv` ("Guías Tu Empleado IA (automático)").
+- Por cada PDF: `sha256sum /home/claude/pdfs/<slug>.pdf` y luego `create_file` con `title` = "<nombre>.pdf", `contentMimeType` = `application/pdf`, `disableConversionToGoogleType` = true, `parentId` = la carpeta, y `base64Content` = `sha256:<hash>:/home/claude/pdfs/<slug>.pdf`.
+- Luego `share_file` con `permissionId` = `anyoneWithLink` y `role` = `reader`. Usa el `shareableLink` como link de entrega. No compartas la carpeta.
+
+### 4. Crear los productos en el bot (conector Railway)
+- Arma un JSON con los 3 productos (solo los de esta tanda):
+```
+[{"nombre": "...", "precio": "$14.900", "valor": "$14.900", "palabras": ["nombre en minúsculas", "otra", "..."],
+  "publico": "...", "promesa": "...", "incluye": ["Sección 1: ...", "..."], "paginas": 22,
+  "link": "https://drive.google.com/file/d/.../view?usp=drivesdk", "ejemplo": "ejemplo concreto de cómo ayuda"}]
+```
+  `palabras`: hasta 10; la primera debe ser el `nombre` en minúsculas. No uses palabras genéricas que choquen con otros productos del bot (planos, hoja de vida, cv, bombillo, cactus, citapro, prompts).
+- `set-variables` en Railway con `staged: false`: proyecto `e004c9dd-e203-4586-8693-f53a00eb1061`, servicio `sync-catalogo` (`7e43206b-68e5-4791-ba22-e03a6b584f56`), entorno production (`89b8af4d-3961-4d9b-894c-abbe23193fe8`), variable `CATALOGO` = ese JSON en una sola línea. Eso redespliega el servicio, que crea o actualiza los productos y termina.
+- Espera ~60 s y revisa con `get-logs` de ese servicio que diga `3 creados` (o actualizados). Si falla, explica por qué en el resumen.
+- No toques el código del bot, del panel ni de `sync-catalogo`, ni otras variables.
+
+### 5. Un artículo SEO por guía
+- Por cada guía publica `posts/<slug>.md` (900–1.400 palabras) que responda gratis la búsqueda principal con información útil de verdad (un adelanto real, no un anuncio), y agrega al frontmatter:
+```
+producto: <nombre exacto del producto>
+precio: $14.900
+producto_resumen: una frase de qué trae la guía
+```
+  Con eso el blog pone un botón "Quiero la guía <nombre>" que abre el WhatsApp con ese texto y el bot reconoce el producto.
+- Mismas reglas de estilo y formato que el artículo diario. No pongas links de Drive.
+
+### 6. Registrar y publicar
+- Agrega las 3 guías a `investigacion/catalogo.json`: `{"nombre", "slug", "fecha", "precio", "palabras", "paginas", "articulo": "/blog/<slug>/"}` (sin link de Drive).
+- En `investigacion/tendencias.md` marca en "Usado en guía" las filas usadas.
+- `node build.js`, luego `git add posts/ investigacion/ && git commit -m "Guías: <n1>, <n2>, <n3>" && git push origin main`.
+
+### 7. Resumen final
+Una línea por guía: nombre, precio, páginas, link de Drive y si el producto quedó creado en el bot.
