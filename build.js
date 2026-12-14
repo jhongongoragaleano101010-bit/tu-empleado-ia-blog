@@ -14,7 +14,7 @@ const TODAY = new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10); // A
 
 const esc = s => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const u = p => SITE_URL + p;
-const waLink = () => `https://wa.me/57${WHATSAPP}?text=${encodeURIComponent("Hola, quiero el PDF Tu Empleado IA con 100 prompts")}`;
+const waLink = (txt = "Hola, quiero el PDF Tu Empleado IA con 100 prompts") => `https://wa.me/57${WHATSAPP}?text=${encodeURIComponent(txt)}`;
 
 function parse(file) {
   const raw = fs.readFileSync(path.join(POSTS_DIR, file), "utf8").replace(/\r\n/g, "\n");
@@ -33,8 +33,16 @@ const posts = fs.readdirSync(POSTS_DIR).filter(f => f.endsWith(".md")).map(parse
   .filter(p => !p.date || p.date <= TODAY)
   .sort((a, b) => (b.date || "").localeCompare(a.date || ""));
 
-function cta() {
+// p: artículo actual. Si trae "producto" en el frontmatter, el CTA vende esa guía.
+function cta(p) {
   if (!WHATSAPP) return "";
+  if (p && p.producto) {
+    const precio = p.precio || "";
+    return `<aside class="cta"><p class="cta-k">Guía en PDF</p>
+<h3>${esc(p.producto)}</h3>
+<p>${esc(p.producto_resumen || "Todo lo que necesitas, paso a paso, listo para aplicar hoy.")}</p>
+<a class="btn" href="${waLink(`Hola, quiero la guía ${p.producto}`)}" rel="nofollow">Quiero la guía${precio ? ` por ${esc(precio)}` : ""} →</a></aside>`;
+  }
   return `<aside class="cta"><p class="cta-k">Para dueños de negocio</p>
 <h3>100 prompts listos para vender más con ChatGPT</h3>
 <p>Ventas por WhatsApp, redes sociales, anuncios, atención al cliente y más. Copia, pega y listo.</p>
@@ -95,7 +103,7 @@ for (const p of posts) {
   const h2 = (html.match(/<h2/g) || []).length;
   if (h2 >= 3) {
     const idx = nthIndex(html, "<h2", Math.ceil(h2 / 2) + 1);
-    if (idx > 0) html = html.slice(0, idx) + cta() + html.slice(idx);
+    if (idx > 0) html = html.slice(0, idx) + cta(p) + html.slice(idx);
   }
   const related = posts.filter(x => x.slug !== p.slug).slice(0, 3)
     .map(x => `<li><a href="${u(`/blog/${x.slug}/`)}">${esc(x.title)}</a></li>`).join("");
@@ -107,7 +115,7 @@ for (const p of posts) {
     schema: { "@context": "https://schema.org", "@type": "BlogPosting", headline: p.title, description: p.description,
       datePublished: p.date, inLanguage: "es-CO", author: { "@type": "Organization", name: SITE_NAME },
       mainEntityOfPage: u(`/blog/${p.slug}/`) },
-    body: `<article class="post"><p class="date">${esc(p.date)}</p><h1>${esc(p.title)}</h1>${html}</article>${cta()}
+    body: `<article class="post"><p class="date">${esc(p.date)}</p><h1>${esc(p.title)}</h1>${html}</article>${cta(p)}
 ${related ? `<section class="related"><h3>Sigue leyendo</h3><ul>${related}</ul></section>` : ""}`
   }));
 }
