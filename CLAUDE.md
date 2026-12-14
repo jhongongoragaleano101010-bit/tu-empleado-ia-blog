@@ -10,6 +10,9 @@ Blog en español (Colombia) que atrae tráfico orgánico de Google y lo lleva al
 - `investigacion/catalogo.json`: lista pública de guías ya creadas (sin links de Drive).
 - **Este repositorio es PÚBLICO.** Nunca guardes aquí los PDF, el JSON de su contenido ni los links de Drive. Los PDF se generan en `/home/claude/pdfs/` (fuera del repositorio).
 
+- **Estadísticas**: el servicio `sync-catalogo` de Railway también mide visitas y clics al WhatsApp del blog y cruza los chats y pedidos del bot por guía. La tarea programada recibe en su mensaje el link del JSON de estadísticas (con su clave); léelo con WebFetch pidiendo el JSON completo tal cual. **Nunca escribas esa clave ni ese link en el repositorio.**
+- `investigacion/aprendizajes.md`: lo que se va aprendiendo de qué funciona (temas, formatos, precios, títulos).
+
 Hay dos tareas programadas. Cada una dice al inicio cuál le toca.
 
 ---
@@ -25,6 +28,7 @@ Hay dos tareas programadas. Cada una dice al inicio cuál le toca.
 
 ### B. Publicar el artículo del día
 
+0. Si el mensaje de la tarea trae el link de estadísticas, mira qué artículos y orígenes traen más visitas en los últimos 30 días y lee `investigacion/aprendizajes.md`; prefiere temas parecidos a los que mejor funcionan.
 1. Elige UNA palabra clave con intención clara, relacionada con IA, ChatGPT, prompts para negocios o con un tema vendible del registro. Revisa títulos y `keywords` de `posts/` para no repetir.
 2. Escribe el artículo (900–1.500 palabras):
    - Útil de verdad: pasos concretos, ejemplos de negocios colombianos y, si el tema es IA, prompts en bloques de código con [corchetes].
@@ -50,9 +54,22 @@ keywords: principal, secundaria, secundaria
 
 ## TAREA CADA 3 DÍAS: 3 guías PDF + productos del bot + SEO
 
+### 0. Aprender de los resultados (antes de elegir)
+- Lee el JSON de estadísticas de 30 y de 90 días (link en el mensaje de la tarea) y `investigacion/catalogo.json`, donde cada guía tiene su `variante`.
+- Por cada guía con al menos 14 días publicada calcula: visitas a su artículo, clics al WhatsApp / visitas, chats y pedidos / chats. Agrupa por cada dimensión de la variante (tipo de tema, formato, precio, estilo de título) y compara.
+- Solo saca conclusiones con datos suficientes (un grupo con al menos 30 visitas o 5 chats). Con menos, anótalo como "sin datos suficientes" y no cambies nada por eso.
+- Escribe arriba en `investigacion/aprendizajes.md` una entrada con la fecha: qué funciona mejor, qué peor y qué vas a probar en esta tanda. Guarda el historial; no borres entradas viejas.
+
 ### 1. Elegir 3 temas
 - Lee `investigacion/tendencias.md` y `investigacion/catalogo.json`. Elige los 3 temas con más señal de búsqueda e intención de compra que **no** estén en el catálogo. Mejor si son distintos entre sí (no 3 de recetas).
 - Aplica las mismas reglas de "sí sirve / no sirve" de la tarea diaria.
+- **Variaciones (para encontrar qué le gusta al público)**: cada guía lleva una `variante` con 4 dimensiones:
+  - `tema`: recetas-para-vender, negocio-desde-casa, plantillas, empleo, habilidad-practica, temporada, hogar, finanzas-basicas, ia-para-negocios.
+  - `formato`: paso-a-paso, plantillas-listas, recetario-con-costos, checklist, prompts-ia.
+  - `precio`: 9900, 14900 o 19900.
+  - `titulo`: numero ("25 recetas…"), beneficio ("Gana plata con…"), problema ("Deja de perder clientes…"), como ("Cómo…").
+  - **Mientras haya pocos datos** (las primeras 4 tandas o sin conclusiones en aprendizajes): las 3 guías de la tanda deben diferir entre sí en tema, formato, precio y estilo de título, y rota las combinaciones que todavía no se han probado.
+  - **Cuando ya haya ganadores** en `aprendizajes.md`: 2 guías usan la combinación ganadora (con temas nuevos) y 1 sigue probando algo distinto. Si un precio o formato sale claramente peor, deja de usarlo.
 - Para cada uno define: `nombre` corto y claro (máximo 45 caracteres, será el nombre del producto y debe ser único), público, promesa (qué resuelve en 1–2 frases) y precio: $9.900 (guía corta o tema básico), $14.900 (normal) o $19.900 (muy completa o con plantillas listas).
 
 ### 2. Investigar y escribir cada guía
@@ -90,9 +107,9 @@ producto_resumen: una frase de qué trae la guía
 - Mismas reglas de estilo y formato que el artículo diario. No pongas links de Drive.
 
 ### 6. Registrar y publicar
-- Agrega las 3 guías a `investigacion/catalogo.json`: `{"nombre", "slug", "fecha", "precio", "palabras", "paginas", "articulo": "/blog/<slug>/"}` (sin link de Drive).
+- Agrega las 3 guías a `investigacion/catalogo.json`: `{"nombre", "slug", "fecha", "precio", "palabras", "paginas", "articulo": "/blog/<slug>/", "variante": {"tema", "formato", "precio", "titulo"}}` (sin link de Drive).
 - En `investigacion/tendencias.md` marca en "Usado en guía" las filas usadas.
 - `node build.js`, luego `git add posts/ investigacion/ && git commit -m "Guías: <n1>, <n2>, <n3>" && git push origin main`.
 
 ### 7. Resumen final
-Una línea por guía: nombre, precio, páginas, link de Drive y si el producto quedó creado en el bot.
+Una línea por guía: nombre, precio, variante, páginas, link de Drive y si el producto quedó creado en el bot. Después, 2 o 3 líneas con lo aprendido de las estadísticas (o "sin datos suficientes todavía").
