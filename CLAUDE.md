@@ -13,6 +13,22 @@ Blog en español (Colombia) que atrae tráfico orgánico de Google y lo lleva al
 - **Estadísticas**: el servicio `sync-catalogo` de Railway también mide visitas y clics al WhatsApp del blog y cruza los chats y pedidos del bot por guía. La tarea programada recibe en su mensaje el link del JSON de estadísticas (con su clave); léelo con WebFetch pidiendo el JSON completo tal cual. **Nunca escribas esa clave ni ese link en el repositorio.**
 - `investigacion/aprendizajes.md`: lo que se va aprendiendo de qué funciona (temas, formatos, precios, títulos).
 
+## REGLAS DE CALIDAD Y SEO (aplican a todo lo que se publica)
+
+Google castiga los sitios que publican muchas páginas hechas con IA que no aportan nada nuevo ("scaled content abuse"). Este sitio sobrevive solo si cada página es más útil que lo que ya hay en Google. Antes de publicar, la página debe cumplir TODO esto; si no, no la publiques:
+
+1. **Intención de búsqueda**: busca la palabra clave en la web y mira qué responden los primeros resultados. Tu página debe responder lo mismo pero mejor y más concreto para Colombia.
+2. **Respuesta primero**: los 2–3 primeros renglones responden directo la pregunta del título. Nada de introducciones de relleno.
+3. **Valor propio** (mínimo 2 de estos): tabla de costos o comparación calculada por ti con precios consultados hoy, plantilla o mensaje listo para copiar, lista de chequeo, ejemplo resuelto con números, errores comunes con su solución, prompts de IA probados para la tarea.
+4. **Datos con fuente**: todo precio, cifra, requisito o fecha sale de una búsqueda de hoy. Si no hay fuente, no lo pongas o di "verifica en tu zona".
+5. **Preguntas frecuentes**: termina con `## Preguntas frecuentes` y 3–5 preguntas reales que la gente hace sobre el tema (de "Otras preguntas de los usuarios" o búsquedas relacionadas), cada una con `### pregunta` y respuesta corta.
+6. **Enlaces internos**: 2–3 enlaces a artículos o guías del sitio que de verdad se relacionen, con texto descriptivo (no "clic aquí"). Formato: `[texto](/tu-empleado-ia-blog/blog/<slug>/)`.
+7. **Sin duplicados**: si ya hay un artículo con la misma intención, NO crees otro: mejora ese (agrega o corrige secciones y pon `updated: AAAA-MM-DD` en su frontmatter).
+8. **Título y descripción**: el título promete exactamente lo que entrega, con la palabra clave al inicio y un gancho (número, año, "paso a paso", "con precios"). Sin mayúsculas sostenidas ni promesas exageradas.
+9. **Naturalidad**: escribe como un colombiano que sabe del tema hablándole a un amigo. Sin repetir la palabra clave a la fuerza, sin frases de IA ("en el mundo actual", "sin lugar a dudas", "en conclusión").
+
+---
+
 Hay dos tareas programadas. Cada una dice al inicio cuál le toca.
 
 ---
@@ -28,9 +44,11 @@ Hay dos tareas programadas. Cada una dice al inicio cuál le toca.
 
 ### B. Publicar el artículo del día
 
+**Los lunes no publiques artículo nuevo**: en su lugar mejora el artículo más viejo o el de menos visitas según las estadísticas (actualiza datos, agrega una tabla o plantilla, preguntas frecuentes y enlaces internos, y pon `updated:` con la fecha de hoy). El resto de días, sigue estos pasos:
+
 0. Si el mensaje de la tarea trae el link de estadísticas, mira qué artículos y orígenes traen más visitas en los últimos 30 días y lee `investigacion/aprendizajes.md`; prefiere temas parecidos a los que mejor funcionan.
 1. Elige UNA palabra clave con intención clara, relacionada con IA, ChatGPT, prompts para negocios o con un tema vendible del registro. Revisa títulos y `keywords` de `posts/` para no repetir.
-2. Escribe el artículo (900–1.500 palabras):
+2. Escribe el artículo (900–1.500 palabras) cumpliendo las REGLAS DE CALIDAD Y SEO:
    - Útil de verdad: pasos concretos, ejemplos de negocios colombianos y, si el tema es IA, prompts en bloques de código con [corchetes].
    - Título con la palabra clave al inicio, máximo ~65 caracteres. `description` de 140–160 caracteres.
    - `##` para secciones (mínimo 4) y `###` para subsecciones. No uses `#`.
@@ -78,6 +96,7 @@ keywords: principal, secundaria, secundaria
 - Guarda el JSON y el PDF en `/home/claude/pdfs/` (NUNCA dentro del repositorio):
   `python3 tools/generar_pdf.py /home/claude/pdfs/<slug>.json /home/claude/pdfs/<slug>.pdf`
 - Revisa cada PDF: número de páginas (14–30) y mira la portada y 2 páginas internas como imagen (`pdftoppm -r 40 -png -f 1 -l 3`). Corrige textos cortados o páginas vacías antes de seguir.
+- Saca la portada para el blog (solo la portada es pública): `pdftoppm -r 60 -png -f 1 -l 1 -singlefile /home/claude/pdfs/<slug>.pdf public/portadas/<slug>` (el nombre debe ser el mismo `<slug>` del artículo de la guía). El blog la muestra sola en el botón de compra, en el catálogo `/guias/` y al compartir en redes.
 
 ### 3. Subir a Google Drive (conector Google Drive)
 - Carpeta destino: `16RIa0ZGOvfd1FPU9SNJKDn5YOvVUPzuv` ("Guías Tu Empleado IA (automático)").
@@ -104,12 +123,13 @@ precio: $14.900
 producto_resumen: una frase de qué trae la guía
 ```
   Con eso el blog pone un botón "Quiero la guía <nombre>" que abre el WhatsApp con ese texto y el bot reconoce el producto.
-- Mismas reglas de estilo y formato que el artículo diario. No pongas links de Drive.
+- Mismas reglas de estilo y formato que el artículo diario y las REGLAS DE CALIDAD Y SEO. Además: un enlace a otra guía o artículo relacionado. No pongas links de Drive.
+- El blog ya pone solo: aviso corto arriba, botón con portada a mitad y al final, barra fija en celular, schema de producto con precio y la página `/guias/`. No los repitas en el texto.
 
 ### 6. Registrar y publicar
 - Agrega las 3 guías a `investigacion/catalogo.json`: `{"nombre", "slug", "fecha", "precio", "palabras", "paginas", "articulo": "/blog/<slug>/", "variante": {"tema", "formato", "precio", "titulo"}}` (sin link de Drive).
 - En `investigacion/tendencias.md` marca en "Usado en guía" las filas usadas.
-- `node build.js`, luego `git add posts/ investigacion/ && git commit -m "Guías: <n1>, <n2>, <n3>" && git push origin main`.
+- `node build.js`, luego `git add posts/ investigacion/ public/portadas/ && git commit -m "Guías: <n1>, <n2>, <n3>" && git push origin main`.
 
 ### 7. Resumen final
 Una línea por guía: nombre, precio, variante, páginas, link de Drive y si el producto quedó creado en el bot. Después, 2 o 3 líneas con lo aprendido de las estadísticas (o "sin datos suficientes todavía").
