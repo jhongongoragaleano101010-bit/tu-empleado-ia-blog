@@ -8,6 +8,7 @@ const SITE_NAME = "Tu Empleado IA";
 const SITE_URL = cfg.siteUrl.replace(/\/$/, "");
 const WHATSAPP = (cfg.whatsappNumber || "").replace(/\D/g, "");
 const ADSENSE = cfg.adsenseClient || "";
+const STATS = cfg.statsUrl || "";
 const POSTS_DIR = path.join(__dirname, "posts");
 const OUT = path.join(__dirname, "dist");
 const TODAY = new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10); // America/Bogota
@@ -41,7 +42,7 @@ function cta(p) {
     return `<aside class="cta"><p class="cta-k">Guía en PDF</p>
 <h3>${esc(p.producto)}</h3>
 <p>${esc(p.producto_resumen || "Todo lo que necesitas, paso a paso, listo para aplicar hoy.")}</p>
-<a class="btn" href="${waLink(`Hola, quiero la guía ${p.producto}`)}" rel="nofollow">Quiero la guía${precio ? ` por ${esc(precio)}` : ""} →</a></aside>`;
+<a class="btn" data-p="${esc(p.producto)}" href="${waLink(`Hola, quiero la guía ${p.producto}`)}" rel="nofollow">Quiero la guía${precio ? ` por ${esc(precio)}` : ""} →</a></aside>`;
   }
   return `<aside class="cta"><p class="cta-k">Para dueños de negocio</p>
 <h3>100 prompts listos para vender más con ChatGPT</h3>
@@ -65,6 +66,11 @@ ${ADSENSE ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/
 <main class="wrap">${body}</main>
 <footer class="foot"><div class="wrap">© ${TODAY.slice(0, 4)} ${SITE_NAME} · Inteligencia artificial práctica para negocios en Colombia</div></footer>
 ${WHATSAPP ? `<a class="float" href="${waLink()}" rel="nofollow" aria-label="WhatsApp">WhatsApp</a>` : ""}
+${STATS ? `<script>(function(){try{var u=${JSON.stringify("__U__")},b=${JSON.stringify(new URL(SITE_URL).pathname.replace(/\/$/, ""))};
+var v;try{v=localStorage.getItem("tvid");if(!v){v=Math.random().toString(36).slice(2,12);localStorage.setItem("tvid",v)}}catch(e){v=""}
+var r=location.pathname.indexOf(b)===0?location.pathname.slice(b.length)||"/":location.pathname;
+function s(o){o.r=r;o.v=v;o.ref=document.referrer||"";var d=JSON.stringify(o);if(navigator.sendBeacon){navigator.sendBeacon(u,d)}else{fetch(u,{method:"POST",body:d,keepalive:true})}}
+s({t:"vista"});document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"]');if(a)s({t:"clic_whatsapp",p:a.getAttribute("data-p")||""})});}catch(e){}})();</script>`.replace("__U__", STATS) : ""}
 </body></html>`;
 }
 
