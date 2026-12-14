@@ -1,1 +1,73 @@
-[]
+[
+  {
+    "nombre": "12 recetas de buñuelos y natilla para vender",
+    "slug": "recetas-bunuelos-natilla-para-vender",
+    "fecha": "2026-12-14",
+    "precio": "$14.900",
+    "palabras": [
+      "12 recetas de buñuelos y natilla para vender",
+      "buñuelos",
+      "natilla",
+      "buñuelos para vender",
+      "natilla para vender",
+      "recetas navideñas",
+      "novena",
+      "receta buñuelos",
+      "receta natilla"
+    ],
+    "paginas": 22,
+    "articulo": "/blog/recetas-bunuelos-natilla-para-vender/",
+    "variante": {
+      "tema": "recetas-para-vender",
+      "formato": "recetario-con-costos",
+      "precio": "14900",
+      "titulo": "numero"
+    }
+  },
+  {
+    "nombre": "Cómo pasar tu entrevista de trabajo",
+    "slug": "como-pasar-entrevista-de-trabajo",
+    "fecha": "2026-12-14",
+    "precio": "$9.900",
+    "palabras": [
+      "cómo pasar tu entrevista de trabajo",
+      "entrevista de trabajo",
+      "entrevista",
+      "preguntas de entrevista",
+      "cuéntame de ti",
+      "pasar entrevista",
+      "entrevista virtual"
+    ],
+    "paginas": 19,
+    "articulo": "/blog/como-pasar-entrevista-de-trabajo/",
+    "variante": {
+      "tema": "empleo",
+      "formato": "checklist",
+      "precio": "9900",
+      "titulo": "como"
+    }
+  },
+  {
+    "nombre": "Deja de sufrir la cuesta de enero",
+    "slug": "cuesta-de-enero-presupuesto",
+    "fecha": "2026-12-14",
+    "precio": "$19.900",
+    "palabras": [
+      "deja de sufrir la cuesta de enero",
+      "cuesta de enero",
+      "presupuesto de enero",
+      "prima de diciembre",
+      "repartir la prima",
+      "presupuesto familiar",
+      "gastos de enero"
+    ],
+    "paginas": 20,
+    "articulo": "/blog/cuesta-de-enero-presupuesto/",
+    "variante": {
+      "tema": "finanzas-basicas",
+      "formato": "plantillas-listas",
+      "precio": "19900",
+      "titulo": "problema"
+    }
+  }
+]
