@@ -69,5 +69,79 @@
       "precio": "19900",
       "titulo": "problema"
     }
+  },
+  {
+    "nombre": "Gana plata con arreglos de ropa en casa",
+    "slug": "arreglos-de-ropa-desde-casa",
+    "fecha": "2026-12-16",
+    "precio": "$9.900",
+    "palabras": [
+      "gana plata con arreglos de ropa en casa",
+      "arreglos de ropa",
+      "arreglo de ropa",
+      "modistería",
+      "modisteria",
+      "costura desde casa",
+      "ruedos",
+      "cambiar cremallera",
+      "cuánto cobrar por arreglos",
+      "máquina de coser"
+    ],
+    "paginas": 22,
+    "articulo": "/blog/arreglos-de-ropa-desde-casa/",
+    "variante": {
+      "tema": "negocio-desde-casa",
+      "formato": "paso-a-paso",
+      "precio": "9900",
+      "titulo": "beneficio"
+    }
+  },
+  {
+    "nombre": "Cómo manejar redes de negocios con IA",
+    "slug": "manejar-redes-sociales-de-negocios-con-ia",
+    "fecha": "2026-12-16",
+    "precio": "$19.900",
+    "palabras": [
+      "cómo manejar redes de negocios con ia",
+      "community manager",
+      "manejar redes sociales",
+      "manejo de redes",
+      "redes sociales para negocios",
+      "community manager con ia",
+      "calendario de contenido",
+      "meta business suite"
+    ],
+    "paginas": 20,
+    "articulo": "/blog/manejar-redes-sociales-de-negocios-con-ia/",
+    "variante": {
+      "tema": "habilidad-practica",
+      "formato": "prompts-ia",
+      "precio": "19900",
+      "titulo": "como"
+    }
+  },
+  {
+    "nombre": "30 promos y mensajes para vender en enero",
+    "slug": "promociones-para-vender-en-enero",
+    "fecha": "2026-12-16",
+    "precio": "$14.900",
+    "palabras": [
+      "30 promos y mensajes para vender en enero",
+      "promociones de enero",
+      "vender en enero",
+      "promos de enero",
+      "promociones para vender en enero",
+      "ventas de enero",
+      "temporada baja",
+      "regreso a clases combo"
+    ],
+    "paginas": 18,
+    "articulo": "/blog/promociones-para-vender-en-enero/",
+    "variante": {
+      "tema": "temporada",
+      "formato": "plantillas-listas",
+      "precio": "14900",
+      "titulo": "numero"
+    }
   }
 ]
