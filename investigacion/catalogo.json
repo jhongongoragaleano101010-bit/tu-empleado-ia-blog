@@ -143,5 +143,78 @@
       "precio": "14900",
       "titulo": "numero"
     }
+  },
+  {
+    "nombre": "Gana plata con paletas y helados caseros",
+    "slug": "paletas-y-helados-caseros-para-vender",
+    "fecha": "2026-12-19",
+    "precio": "$19.900",
+    "palabras": [
+      "gana plata con paletas y helados caseros",
+      "paletas",
+      "paletas caseras",
+      "helados caseros",
+      "bolis",
+      "paletas para vender",
+      "helados para vender",
+      "bolis para vender",
+      "paletas de fruta"
+    ],
+    "paginas": 30,
+    "articulo": "/blog/paletas-y-helados-caseros-para-vender/",
+    "variante": {
+      "tema": "recetas-para-vender",
+      "formato": "recetario-con-costos",
+      "precio": "19900",
+      "titulo": "beneficio"
+    }
+  },
+  {
+    "nombre": "Cómo usar ChatGPT gratis en tu negocio",
+    "slug": "chatgpt-gratis-go-o-plus",
+    "fecha": "2026-12-19",
+    "precio": "$9.900",
+    "palabras": [
+      "cómo usar chatgpt gratis en tu negocio",
+      "chatgpt gratis",
+      "chatgpt go",
+      "chatgpt plus",
+      "chatgpt para negocios",
+      "chatgpt gratis negocio",
+      "plan gratis chatgpt"
+    ],
+    "paginas": 18,
+    "articulo": "/blog/chatgpt-gratis-go-o-plus/",
+    "variante": {
+      "tema": "ia-para-negocios",
+      "formato": "paso-a-paso",
+      "precio": "9900",
+      "titulo": "como"
+    }
+  },
+  {
+    "nombre": "Deja de enredarte con las cuentas del negocio",
+    "slug": "cuentas-de-un-negocio-pequeno",
+    "fecha": "2026-12-19",
+    "precio": "$14.900",
+    "palabras": [
+      "deja de enredarte con las cuentas del negocio",
+      "cuentas del negocio",
+      "flujo de caja",
+      "cuaderno de caja",
+      "inventario",
+      "fiados",
+      "llevar cuentas",
+      "plantilla de inventario",
+      "plantilla flujo de caja"
+    ],
+    "paginas": 23,
+    "articulo": "/blog/cuentas-de-un-negocio-pequeno/",
+    "variante": {
+      "tema": "plantillas",
+      "formato": "plantillas-listas",
+      "precio": "14900",
+      "titulo": "problema"
+    }
   }
 ]

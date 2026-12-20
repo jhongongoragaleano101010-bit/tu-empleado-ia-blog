@@ -2,6 +2,16 @@
 
 La tarea de cada 3 días escribe aquí arriba una entrada con fecha después de revisar las estadísticas. No borrar entradas viejas.
 
+## 2026-12-19 — Tanda 3
+- Estadísticas: el JSON de 30 días que llegó fue una copia guardada del 16-dic (mismos números de la tanda 2: 5 vistas, 2 personas, 1 clic en la guía de entrevista, 1 chat del producto de 100 prompts, 0 pedidos; orígenes 3 directo, 1 Google, 1 interno). El de 90 días solo llegó resumido con los mismos totales. No hubo datos nuevos desde el 14-dic en lo que se pudo leer.
+- La guía más antigua tiene 5 días (14-dic): ninguna cumple 14 días y ningún grupo llega a 30 visitas o 5 chats. Sin datos suficientes; no se cambia nada por esto.
+- Qué funciona mejor / peor: sin datos suficientes todavía.
+- Qué se prueba en esta tanda (distintas entre sí en las 4 dimensiones; estrenan temas ia-para-negocios y plantillas, recetario a $19.900, paso-a-paso a otro tema y título problema con plantillas):
+  - Gana plata con paletas y helados caseros: recetas-para-vender · recetario-con-costos · 19900 · título beneficio.
+  - Cómo usar ChatGPT gratis en tu negocio: ia-para-negocios · paso-a-paso · 9900 · título como.
+  - Deja de enredarte con las cuentas del negocio: plantillas · plantillas-listas · 14900 · título problema.
+- Pendiente de probar: tema hogar; formatos checklist y prompts-ia con otros precios; título numero con temas distintos a recetas y temporada.
+
 ## 2026-12-16 — Tanda 2
 - Estadísticas (30 y 90 días, iguales): 5 vistas, 2 personas, 1 clic al WhatsApp, 1 chat, 0 pedidos; todo el 14-dic. Orígenes: 3 directo, 1 Google, 1 interno. Vistas por artículo: buñuelos y natilla 2, entrevista 1, prompts para Instagram 1. El único clic fue en la guía de entrevista; el único chat fue del producto de 100 prompts.
 - Ninguna guía tiene 14 días publicada y ningún grupo llega a 30 visitas o 5 chats: sin datos suficientes. No se cambia nada por esto.
