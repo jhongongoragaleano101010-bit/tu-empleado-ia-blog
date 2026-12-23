@@ -2,6 +2,17 @@
 
 La tarea de cada 3 días escribe aquí arriba una entrada con fecha después de revisar las estadísticas. No borrar entradas viejas.
 
+## 2026-12-22 — Tanda 4
+- Estadísticas: no se pudieron leer en esta corrida (el JSON de 30 y 90 días no fue accesible desde la sesión: el permiso de lectura no se respondió a tiempo y la red de la sesión no permite ese servidor). Sin datos nuevos.
+- Ninguna guía cumple todavía 14 días publicada salvo las del 14-dic (8 días): sin datos suficientes; no se cambia nada por esto.
+- Qué funciona mejor / peor: sin datos suficientes todavía.
+- Qué se prueba en esta tanda (distintas entre sí en las 4 dimensiones; estrena tema hogar, recetario a $9.900, título numero con tema distinto a recetas/temporada, checklist a $14.900 y título beneficio con plantillas):
+  - 12 desayunos sorpresa para vender con costos: negocio-desde-casa · recetario-con-costos · 9900 · título numero.
+  - Cómo ahorrar en el regreso a clases 2027: temporada · checklist · 14900 · título como.
+  - Casa ordenada en 30 días sin agotarte: hogar · plantillas-listas · 19900 · título beneficio.
+- Esta es la última tanda de exploración pura (4 de 4). Desde la tanda 5, si ya hay datos con 30 visitas o 5 chats por grupo, 2 guías usan la combinación ganadora; si no, se sigue rotando.
+- Pendiente de probar: prompts-ia a $9.900 o $14.900; checklist a $19.900; paso-a-paso a $14.900; título problema con temas de hogar o empleo.
+
 ## 2026-12-19 — Tanda 3
 - Estadísticas: el JSON de 30 días que llegó fue una copia guardada del 16-dic (mismos números de la tanda 2: 5 vistas, 2 personas, 1 clic en la guía de entrevista, 1 chat del producto de 100 prompts, 0 pedidos; orígenes 3 directo, 1 Google, 1 interno). El de 90 días solo llegó resumido con los mismos totales. No hubo datos nuevos desde el 14-dic en lo que se pudo leer.
 - La guía más antigua tiene 5 días (14-dic): ninguna cumple 14 días y ningún grupo llega a 30 visitas o 5 chats. Sin datos suficientes; no se cambia nada por esto.

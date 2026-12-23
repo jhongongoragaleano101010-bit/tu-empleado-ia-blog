@@ -216,5 +216,76 @@
       "precio": "14900",
       "titulo": "problema"
     }
+  },
+  {
+    "nombre": "12 desayunos sorpresa para vender con costos",
+    "slug": "desayunos-sorpresa-para-vender",
+    "fecha": "2026-12-22",
+    "precio": "$9.900",
+    "palabras": [
+      "12 desayunos sorpresa para vender con costos",
+      "desayunos sorpresa",
+      "desayuno sorpresa",
+      "desayunos sorpresa para vender",
+      "desayuno a domicilio",
+      "desayunos para vender",
+      "negocio de desayunos"
+    ],
+    "paginas": 28,
+    "articulo": "/blog/desayunos-sorpresa-para-vender/",
+    "variante": {
+      "tema": "negocio-desde-casa",
+      "formato": "recetario-con-costos",
+      "precio": "9900",
+      "titulo": "numero"
+    }
+  },
+  {
+    "nombre": "Cómo ahorrar en el regreso a clases 2027",
+    "slug": "ahorrar-regreso-a-clases-2027",
+    "fecha": "2026-12-22",
+    "precio": "$14.900",
+    "palabras": [
+      "cómo ahorrar en el regreso a clases 2027",
+      "regreso a clases",
+      "útiles escolares",
+      "lista de útiles",
+      "lista escolar",
+      "uniformes escolares",
+      "presupuesto escolar",
+      "útiles baratos"
+    ],
+    "paginas": 24,
+    "articulo": "/blog/ahorrar-regreso-a-clases-2027/",
+    "variante": {
+      "tema": "temporada",
+      "formato": "checklist",
+      "precio": "14900",
+      "titulo": "como"
+    }
+  },
+  {
+    "nombre": "Casa ordenada en 30 días sin agotarte",
+    "slug": "organizar-la-casa-en-30-dias",
+    "fecha": "2026-12-22",
+    "precio": "$19.900",
+    "palabras": [
+      "casa ordenada en 30 días sin agotarte",
+      "casa ordenada",
+      "organizar la casa",
+      "ordenar la casa",
+      "orden en casa",
+      "rutina de limpieza",
+      "organizar el clóset",
+      "limpieza del hogar"
+    ],
+    "paginas": 25,
+    "articulo": "/blog/organizar-la-casa-en-30-dias/",
+    "variante": {
+      "tema": "hogar",
+      "formato": "plantillas-listas",
+      "precio": "19900",
+      "titulo": "beneficio"
+    }
   }
 ]
