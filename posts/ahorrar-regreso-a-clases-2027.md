@@ -2,6 +2,7 @@
 title: "Regreso a clases 2027: cómo ahorrar en útiles con precios"
 description: Cómo ahorrar en el regreso a clases 2027 en Colombia: precios de útiles comparados entre tiendas, lo que el colegio no puede exigir y un presupuesto por hijo.
 date: 2026-12-22
+updated: 2026-12-23
 keywords: regreso a clases 2027, ahorrar en útiles escolares, lista de útiles escolares 2027, precios útiles escolares Colombia
 producto: Cómo ahorrar en el regreso a clases 2027
 precio: $14.900
@@ -128,6 +129,10 @@ Funciona con la versión gratis. Si no sabes qué plan te sirve, mira [cómo usa
 | Ir sin inventario | Primero la mesa, después la lista |
 | Dejar los uniformes de último | Mide y compra con 2 o 3 semanas |
 | No marcar las cosas | Lo que no tiene nombre se pierde y toca comprarlo otra vez |
+
+## Marca los cuadernos sin pagar de más
+
+Marcar todo desde el primer día evita reponer útiles perdidos. Tienes una lista de útiles gratis para imprimir y el orden completo en [cómo marcar cuadernos paso a paso](/tu-empleado-ia-blog/blog/como-marcar-cuadernos/). Si necesitas ideas de dibujo, mira estas [portadas para cuadernos por materia](/tu-empleado-ia-blog/blog/portadas-para-cuadernos-por-materia/), con una gratis para colorear. Imprimir en blanco y negro para que el niño la coloree sale más barato que imprimir a color.
 
 ## Preguntas frecuentes
 
