@@ -8,6 +8,7 @@
     "build": "node build.js"
   },
   "dependencies": {
+    "image-size": "^1.2.1",
     "marked": "^12.0.2"
   }
 }

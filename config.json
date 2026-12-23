@@ -3,5 +3,17 @@
   "whatsappNumber": "3108457857",
   "adsenseClient": "",
   "adsTxt": "",
-  "statsUrl": "https://sync-catalogo-production.up.railway.app/e"
+  "statsUrl": "https://sync-catalogo-production.up.railway.app/e",
+  "temporada": [
+    "portadas-para-cuadernos-por-materia",
+    "como-marcar-cuadernos",
+    "portadas-aesthetic-para-cuadernos",
+    "portadas-de-ciencias-sociales",
+    "portadas-de-espanol",
+    "portadas-de-ingles",
+    "portadas-de-matematicas",
+    "portadas-de-ciencias-naturales",
+    "portadas-de-etica",
+    "ahorrar-regreso-a-clases-2027"
+  ]
 }

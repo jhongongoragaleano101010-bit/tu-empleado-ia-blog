@@ -2,6 +2,7 @@
 const fs = require("fs");
 const path = require("path");
 const { marked } = require("marked");
+const { imageSize } = require("image-size");
 
 const cfg = JSON.parse(fs.readFileSync(path.join(__dirname, "config.json"), "utf8"));
 const SITE_NAME = "Tu Empleado IA";
@@ -40,6 +41,17 @@ const posts = fs.readdirSync(POSTS_DIR).filter(f => f.endsWith(".md")).map(parse
   .filter(p => !p.date || p.date <= TODAY)
   .sort((a, b) => (b.date || "").localeCompare(a.date || ""));
 const guias = posts.filter(p => p.producto);
+// "oferta: <slug>" en un artículo sin producto muestra el botón de esa guía (sin repetirla en /guias/).
+const ofertaDe = p => p && !p.producto && p.oferta ? guias.find(g => g.slug === p.oferta) : null;
+
+// Imágenes de los artículos: medidas (evita saltos), carga diferida desde la segunda.
+function medidas(src) {
+  try { const r = imageSize(fs.readFileSync(path.join(PUBLIC, src.replace(/^.*?\/tu-empleado-ia-blog/, "")))); return ` width="${r.width}" height="${r.height}"`; } catch (e) { return ""; }
+}
+function imagenes(html) {
+  let n = 0;
+  return html.replace(/<img src="([^"]+)"/g, (m, src) => `<img src="${src}"${medidas(src)}${n++ ? ' loading="lazy" decoding="async"' : ' fetchpriority="high"'}`);
+}
 
 // ---------- CTA ----------
 function cta(p) {
@@ -130,6 +142,8 @@ fs.cpSync(PUBLIC, OUT, { recursive: true });
 write(".nojekyll", "");
 
 // ---------- Inicio ----------
+const TEMPORADA = cfg.temporada || [];
+const temporada = TEMPORADA.map(s => posts.find(p => p.slug === s)).filter(Boolean);
 const card = p => `<a class="card" href="${u(`/blog/${p.slug}/`)}">${p.portada ? `<img src="${u(p.portada)}" alt="" width="90" height="127" loading="lazy">` : ""}<div>
 <span class="date">${esc(p.date)}${p.producto ? ` · <b class="tag">Guía ${esc(p.precio || "")}</b>` : ""}</span><h2>${esc(p.title)}</h2><p>${esc(p.description)}</p><span class="more">Leer artículo →</span></div></a>`;
 write("index.html", layout({
@@ -141,6 +155,7 @@ write("index.html", layout({
   body: `<section class="hero"><h1>Guías prácticas para emprender y vender más</h1>
 <p>Paso a paso, plantillas y prompts de inteligencia artificial para tu negocio en Colombia, sin saber de tecnología.</p></section>
 ${guias.length ? `<p class="seeall"><a href="${u("/guias/")}">Ver todas las guías en PDF →</a></p>` : ""}
+${temporada.length ? `<section class="temporada"><h2>Regreso a clases 2027</h2><ul>${temporada.map(p => `<li><a href="${u(`/blog/${p.slug}/`)}">${esc(p.title)}</a></li>`).join("")}</ul></section>` : ""}
 <section class="grid">${posts.map(card).join("") || "<p>Pronto nuevos artículos.</p>"}</section>${cta()}`
 }));
 
@@ -162,19 +177,20 @@ ${WHATSAPP ? `<a class="btn" href="${waLink()}" rel="nofollow">Quiero los 100 pr
 
 // ---------- Artículos ----------
 for (const p of posts) {
-  let html = marked.parse(p.body);
+  let html = imagenes(marked.parse(p.body));
+  const of = ofertaDe(p);
   // aviso corto después del primer párrafo
   if (p.producto) { const i = html.indexOf("</p>"); if (i > 0) html = html.slice(0, i + 4) + ctaMini(p) + html.slice(i + 4); }
   const h2 = (html.match(/<h2/g) || []).length;
   if (h2 >= 3) {
     const idx = nthIndex(html, "<h2", Math.ceil(h2 / 2) + 1);
-    if (idx > 0) html = html.slice(0, idx) + cta(p) + html.slice(idx);
+    if (idx > 0) html = html.slice(0, idx) + cta(of || p) + html.slice(idx);
   }
   const rel = relacionados(p).map(x => `<li><a href="${u(`/blog/${x.slug}/`)}">${esc(x.title)}</a>${x.producto ? " <small>(guía)</small>" : ""}</li>`).join("");
   const schema = [crumbs([["Inicio", "/"], [p.producto ? "Guías" : "Blog", p.producto ? "/guias/" : "/"], [p.title, `/blog/${p.slug}/`]]),
     { "@context": "https://schema.org", "@type": "BlogPosting", headline: p.title, description: p.description,
       datePublished: p.date, dateModified: p.updated || p.date, inLanguage: "es-CO", author: ORG, publisher: ORG,
-      mainEntityOfPage: u(`/blog/${p.slug}/`), ...(p.portada ? { image: u(p.portada) } : {}) }];
+      mainEntityOfPage: u(`/blog/${p.slug}/`), ...(p.portada || p.imagen ? { image: u(p.portada || p.imagen) } : {}) }];
   if (p.producto && precioNum(p.precio)) {
     schema.push({ "@context": "https://schema.org", "@type": "Product", name: p.producto, description: p.producto_resumen || p.description,
       ...(p.portada ? { image: u(p.portada) } : {}), brand: { "@type": "Brand", name: SITE_NAME },
@@ -182,14 +198,14 @@ for (const p of posts) {
         url: u(`/blog/${p.slug}/`), seller: ORG } });
   }
   write(`blog/${p.slug}/index.html`, layout({
-    title: `${p.title} | ${SITE_NAME}`,
+    title: p.title.length <= 43 ? `${p.title} | ${SITE_NAME}` : p.title,
     description: p.description,
     canonical: `/blog/${p.slug}/`,
     type: "article",
-    image: p.portada,
+    image: p.portada || p.imagen || "/portadas/tu-empleado-ia.png",
     schema,
-    extra: p.producto ? barra(p) : "",
-    body: `<article class="post"><p class="date">${esc(p.date)}${p.updated ? ` · actualizado ${esc(p.updated)}` : ""}</p><h1>${esc(p.title)}</h1>${html}</article>${cta(p)}
+    extra: p.producto || of ? barra(of || p) : "",
+    body: `<article class="post"><p class="date">${esc(p.date)}${p.updated ? ` · actualizado ${esc(p.updated)}` : ""}</p><h1>${esc(p.title)}</h1>${html}</article>${cta(of || p)}
 ${rel ? `<section class="related"><h3>Sigue leyendo</h3><ul>${rel}</ul></section>` : ""}`
   }));
 }
@@ -216,9 +232,9 @@ write("privacidad/index.html", layout({
 write("404.html", layout({ title: "Página no encontrada", description: "", canonical: "/404.html",
   body: `<section class="hero"><h1>Esta página no existe</h1><p><a href="${u("/")}">Volver al inicio</a></p></section>` }));
 const urls = [["/", TODAY], ["/guias/", guias[0]?.date || TODAY], ["/sobre/", ""], ["/privacidad/", ""]]
-  .concat(posts.map(p => [`/blog/${p.slug}/`, p.updated || p.date]));
-write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">` +
-  urls.map(([l, d]) => `<url><loc>${u(l)}</loc>${d ? `<lastmod>${d}</lastmod>` : ""}</url>`).join("") + `</urlset>`);
+  .concat(posts.map(p => [`/blog/${p.slug}/`, p.updated || p.date, [...p.body.matchAll(/!\[[^\]]*\]\((\/tu-empleado-ia-blog)?([^)]+)\)/g)].map(m => u(m[2]))]));
+write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">` +
+  urls.map(([l, d, im]) => `<url><loc>${u(l)}</loc>${d ? `<lastmod>${d}</lastmod>` : ""}${(im || []).map(i => `<image:image><image:loc>${i}</image:loc></image:image>`).join("")}</url>`).join("") + `</urlset>`);
 write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${u("/sitemap.xml")}\n`);
 if (cfg.adsTxt) write("ads.txt", cfg.adsTxt + "\n");
 

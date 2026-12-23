@@ -116,6 +116,8 @@ Si quieres más ideas para temporada floja, mira estas [promociones para vender 
 
 Y la higiene no se negocia: manos lavadas, cabello recogido, agua potable, leche pasteurizada y nunca volver a congelar una paleta derretida. Antes de vender a tiendas o en cantidad, pregunta en la secretaría de salud de tu municipio qué requisitos piden para vender alimentos.
 
+Si quieres sumar otro producto por encargo, mira [cuánto cuesta armar desayunos sorpresa](/tu-empleado-ia-blog/blog/desayunos-sorpresa-para-vender/). Para saber si de verdad estás ganando, usa las plantillas de [cuentas para un negocio pequeño](/tu-empleado-ia-blog/blog/cuentas-de-un-negocio-pequeno/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta hacer una paleta de fruta casera?

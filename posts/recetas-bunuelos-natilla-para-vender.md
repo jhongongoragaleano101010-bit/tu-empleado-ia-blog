@@ -1,5 +1,5 @@
 ---
-title: "Buñuelos y natilla para vender: recetas, costos y precios 2026"
+title: "Buñuelos y natilla para vender: recetas, costos y precios"
 description: Receta de buñuelos y natilla para vender en novenas, con costo por unidad calculado con precios de diciembre de 2026, fórmula de precio y combos.
 date: 2026-12-14
 keywords: buñuelos para vender, natilla para vender, recetas para vender en navidad, costo de un buñuelo

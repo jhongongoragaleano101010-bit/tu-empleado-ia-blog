@@ -1,5 +1,5 @@
 ---
-title: "Cómo pasar una entrevista de trabajo: 12 preguntas y respuestas"
+title: "Entrevista de trabajo: 12 preguntas y respuestas para pasarla"
 description: Cómo pasar una entrevista de trabajo en Colombia. Las preguntas más comunes con ejemplos de respuesta, preguntas trampa y checklist para el día de la cita.
 date: 2026-12-14
 keywords: como pasar una entrevista de trabajo, preguntas de entrevista de trabajo, cuentame de ti, entrevista de trabajo virtual
@@ -100,6 +100,8 @@ Buenas tardes, [nombre]. Gracias por su tiempo hoy en la entrevista para [cargo]
 ```
 
 Si pasa el plazo que te dieron, espera dos días hábiles y manda un solo mensaje de seguimiento. Mientras tanto, sigue aplicando a otras ofertas.
+
+Si la vacante pide inglés, este [plan de 30 días para practicar inglés con ChatGPT](/tu-empleado-ia-blog/blog/aprender-ingles-con-chatgpt/) trae simulacros de entrevista.
 
 ## Preguntas frecuentes
 

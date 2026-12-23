@@ -2,6 +2,12 @@
 
 La tarea de cada 3 días escribe aquí arriba una entrada con fecha después de revisar las estadísticas. No borrar entradas viejas.
 
+## 2026-12-23 — Auditoría SEO
+- Indexación: 3 páginas en Google de 26. El sitemap sale "No se ha podido obtener" sin fecha de lectura; el archivo es válido. Mientras siga así, las páginas se piden a mano y se enlazan desde la portada.
+- Regla nueva: cada página nueva sale con mínimo 3 enlaces desde otros artículos relacionados, título de máximo 60 caracteres (la marca se quita sola si no cabe) e imágenes con texto alternativo.
+- Un artículo sin producto puede mostrar el botón de una guía con `oferta: <slug de la guía>` en el frontmatter; `imagen:` pone la foto para compartir. El bloque de temporada de la portada sale de `temporada` en `config.json`.
+- Se crearon 6 páginas por materia (sociales, español, inglés, matemáticas, naturales, ética), cada una con contenido propio y una portada gratis distinta. No crear más por materia hasta ver si Google las indexa.
+
 ## 2026-12-23 — Prueba de ángulos: kit de portadas para cuadernos
 - El mismo PDF (141 páginas, $19.900) se ofrece con 3 nombres para medir el ángulo: "Portadas para cuadernos por materia" (variedad), "Kit para marcar cuadernos" (rapidez para papás) y "Portadas aesthetic y tiernas para cuadernos" (estilo).
 - Precio y contenido iguales: solo cambia cómo se ofrece. No cambiar el precio de uno solo mientras dure la prueba.

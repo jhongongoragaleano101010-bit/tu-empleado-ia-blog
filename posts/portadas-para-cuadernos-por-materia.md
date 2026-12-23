@@ -20,11 +20,15 @@ Mapas, montañas, un pueblo o el transporte típico de tu región. En estas ver�
 
 ![Tres portadas de Ciencias Sociales para cuadernos: Colombia, animales y aesthetic](/tu-empleado-ia-blog/img/portadas-de-ciencias-sociales-para-cuadernos.jpg)
 
+Paso a paso y una gratis para colorear: [portadas de Ciencias Sociales](/tu-empleado-ia-blog/blog/portadas-de-ciencias-sociales/).
+
 ### Portadas de Español
 
-Libros, letras sueltas y signos. La eñe grande siempre funciona porque nadie más la tiene.
+Libros, letras sueltas y signos. La eñe grande siempre funciona: se reconoce de una vez.
 
 ![Tres portadas de Español para cuadernos: Colombia, animales y aesthetic](/tu-empleado-ia-blog/img/portadas-de-espanol-para-cuadernos.jpg)
+
+Paso a paso y una gratis para colorear: [portadas de Español](/tu-empleado-ia-blog/blog/portadas-de-espanol/).
 
 ### Portadas de Inglés
 
@@ -32,11 +36,15 @@ Burbujas de conversación con frases cortas que el niño ya sabe leer: Hello, Th
 
 ![Tres portadas de Inglés para cuadernos: Colombia, animales y aesthetic](/tu-empleado-ia-blog/img/portadas-de-ingles-para-cuadernos.jpg)
 
+Paso a paso y una gratis para colorear: [portadas de Inglés](/tu-empleado-ia-blog/blog/portadas-de-ingles/).
+
 ### Portadas de Matemáticas
 
 Figuras geométricas, regla y transportador. Es la más fácil de hacer a mano porque todo se traza con regla.
 
 ![Tres portadas de Matemáticas para cuadernos: Colombia, animales y aesthetic](/tu-empleado-ia-blog/img/portadas-de-matematicas-para-cuadernos.jpg)
+
+Paso a paso y una gratis para colorear: [portadas de Matemáticas](/tu-empleado-ia-blog/blog/portadas-de-matematicas/).
 
 ### Portadas de Ciencias Naturales
 
@@ -44,11 +52,15 @@ Hojas, animales y paisajes. Si quieres algo distinto, dibuja un páramo con frai
 
 ![Tres portadas de Ciencias Naturales para cuadernos: Colombia, animales y aesthetic](/tu-empleado-ia-blog/img/portadas-de-ciencias-naturales-para-cuadernos.jpg)
 
+Paso a paso y una gratis para colorear: [portadas de Ciencias Naturales](/tu-empleado-ia-blog/blog/portadas-de-ciencias-naturales/).
+
 ### Portadas de Ética
 
 Manos, corazones y personas diferentes entre sí. Pocas figuras y grandes.
 
 ![Tres portadas de Ética para cuadernos: Colombia, animales y aesthetic](/tu-empleado-ia-blog/img/portadas-de-etica-para-cuadernos.jpg)
+
+Paso a paso y una gratis para colorear: [portadas de Ética](/tu-empleado-ia-blog/blog/portadas-de-etica/).
 
 ### Portadas de Artística
 

@@ -143,6 +143,8 @@ Si quieres más mensajes listos, mira estos [prompts para vender por WhatsApp](/
 
 Para vender comida preparada puede haber requisitos sanitarios en tu municipio, como el curso de manipulación de alimentos. Pregunta en la secretaría de salud de tu ciudad antes de crecer.
 
+En los días calientes entre semana puedes vender también [paletas caseras con costos calculados](/tu-empleado-ia-blog/blog/paletas-y-helados-caseros-para-vender/). Y si vas a pedir plata prestada o a buscar socio, arma primero tu [plan de negocio con ChatGPT](/tu-empleado-ia-blog/blog/plan-de-negocio-con-chatgpt/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta hacer un desayuno sorpresa?

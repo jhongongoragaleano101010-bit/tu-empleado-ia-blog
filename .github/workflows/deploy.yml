@@ -30,3 +30,12 @@ jobs:
           path: dist
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: Avisar a Bing y otros buscadores (IndexNow)
+        continue-on-error: true
+        run: |
+          node -e '
+          const s="https://jhongongoragaleano101010-bit.github.io/tu-empleado-ia-blog";
+          const x=require("fs").readFileSync("dist/sitemap.xml","utf8");
+          const corte=new Date(Date.now()-2*864e5).toISOString().slice(0,10);
+          const urlList=[...x.matchAll(/<loc>([^<]+)<\/loc><lastmod>([^<]+)/g)].filter(m=>m[2]>=corte).map(m=>m[1]);
+          fetch("https://api.indexnow.org/indexnow",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({host:new URL(s).host,key:"83373f35a8399bcdbb83ae3e1f0a3047",keyLocation:s+"/83373f35a8399bcdbb83ae3e1f0a3047.txt",urlList})}).then(r=>console.log("IndexNow",r.status,urlList.length));'

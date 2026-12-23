@@ -1,5 +1,5 @@
 ---
-title: "Cómo usar ChatGPT en tu negocio: guía 2026 con prompts y precios"
+title: "Cómo usar ChatGPT en tu negocio: guía con prompts y precios"
 description: Cómo usar ChatGPT en tu negocio paso a paso: qué plan te sirve con precios en pesos, prompts listos para ventas y redes, y un plan de 7 días para empezar.
 date: 2026-12-12
 updated: 2026-12-14
@@ -142,6 +142,8 @@ Para diciembre tienes ideas concretas en [prompts para vender en Navidad](/tu-em
 - **Quedarte con la primera respuesta.** Solución: pide "otra versión", "más corto" o "más como habla un paisa/costeño/rolo".
 - **Darle datos privados.** Solución: no escribas contraseñas, números de tarjeta ni cédulas o teléfonos de tus clientes.
 - **Pagar antes de tiempo.** Solución: usa el plan gratis un mes; paga solo si te quedas sin mensajes varias veces por semana.
+
+Cuando ya lo uses a diario, puedes cobrar por ese trabajo: aquí está [cómo empezar de community manager desde casa](/tu-empleado-ia-blog/blog/manejar-redes-sociales-de-negocios-con-ia/).
 
 ## Preguntas frecuentes
 

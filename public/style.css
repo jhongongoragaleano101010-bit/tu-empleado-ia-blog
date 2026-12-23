@@ -1,6 +1,6 @@
 *{box-sizing:border-box}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1e293b;background:#f8fafc;line-height:1.7;font-size:18px}
-a{color:#ea580c}
+a{color:#c2410c}
 .wrap{max-width:760px;margin:0 auto;padding:0 20px}
 .top{background:#0f172a;border-bottom:4px solid #f97316}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1000px}
@@ -15,8 +15,8 @@ a{color:#ea580c}
 .card:hover{transform:translateY(-2px)}
 .card h2{font-size:22px;line-height:1.3;margin:4px 0 6px;color:#0f172a}
 .card p{margin:0 0 8px;color:#475569;font-size:16px}
-.date{font-size:13px;color:#94a3b8}
-.more{font-weight:700;font-size:15px;color:#ea580c}
+.date{font-size:13px;color:#64748b}
+.more{font-weight:700;font-size:15px;color:#c2410c}
 .post{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:32px 28px;margin:28px 0}
 .post h1{font-size:34px;line-height:1.2;margin:4px 0 20px;color:#0f172a}
 .post h2{font-size:25px;margin:34px 0 10px;color:#0f172a}
@@ -55,3 +55,5 @@ body:has(.sticky){padding-bottom:62px}
 .post p>img{display:block;max-width:100%;height:auto;border-radius:8px;border:1px solid #e2e8f0}
 
 @media(max-width:600px){.post table{display:block;overflow-x:auto}}
+
+.temporada{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:20px 22px;margin:8px 0}.temporada h2{margin:0 0 8px;font-size:24px;color:#0f172a}.temporada ul{margin:0;padding-left:20px;columns:2;column-gap:32px}.temporada li{break-inside:avoid;margin-bottom:8px;line-height:1.4;font-size:16px}@media(max-width:600px){.temporada ul{columns:1}}
