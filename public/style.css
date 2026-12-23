@@ -51,3 +51,7 @@ body:has(.sticky){padding-bottom:62px}
 .foot a{color:#cbd5e1}
 @media(min-width:700px){.sticky{display:none}body:has(.sticky){padding-bottom:0}}
 @media(max-width:600px){.cta.con-img{flex-direction:column;align-items:flex-start}.cta img{width:120px}.top nav a{margin-left:10px;font-size:14px}}
+
+.post p>img{display:block;max-width:100%;height:auto;border-radius:8px;border:1px solid #e2e8f0}
+
+@media(max-width:600px){.post table{display:block;overflow-x:auto}}

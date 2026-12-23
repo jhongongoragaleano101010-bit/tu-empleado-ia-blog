@@ -287,5 +287,56 @@
       "precio": "19900",
       "titulo": "beneficio"
     }
+  },
+  {
+    "nombre": "Portadas para cuadernos por materia",
+    "slug": "portadas-para-cuadernos-por-materia",
+    "fecha": "2026-12-23",
+    "precio": "$19.900",
+    "palabras": [
+      "portadas para cuadernos por materia"
+    ],
+    "paginas": 141,
+    "articulo": "/blog/portadas-para-cuadernos-por-materia/",
+    "variante": {
+      "tema": "temporada",
+      "formato": "plantillas-listas",
+      "precio": "19900",
+      "titulo": "angulo-variedad"
+    }
+  },
+  {
+    "nombre": "Kit para marcar cuadernos",
+    "slug": "como-marcar-cuadernos",
+    "fecha": "2026-12-23",
+    "precio": "$19.900",
+    "palabras": [
+      "kit para marcar cuadernos"
+    ],
+    "paginas": 141,
+    "articulo": "/blog/como-marcar-cuadernos/",
+    "variante": {
+      "tema": "temporada",
+      "formato": "plantillas-listas",
+      "precio": "19900",
+      "titulo": "angulo-rapidez"
+    }
+  },
+  {
+    "nombre": "Portadas aesthetic y tiernas para cuadernos",
+    "slug": "portadas-aesthetic-para-cuadernos",
+    "fecha": "2026-12-23",
+    "precio": "$19.900",
+    "palabras": [
+      "portadas aesthetic y tiernas para cuadernos"
+    ],
+    "paginas": 141,
+    "articulo": "/blog/portadas-aesthetic-para-cuadernos/",
+    "variante": {
+      "tema": "temporada",
+      "formato": "plantillas-listas",
+      "precio": "19900",
+      "titulo": "angulo-estilo"
+    }
   }
 ]

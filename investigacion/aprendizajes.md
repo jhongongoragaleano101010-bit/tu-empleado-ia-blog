@@ -2,6 +2,12 @@
 
 La tarea de cada 3 días escribe aquí arriba una entrada con fecha después de revisar las estadísticas. No borrar entradas viejas.
 
+## 2026-12-23 — Prueba de ángulos: kit de portadas para cuadernos
+- El mismo PDF (141 páginas, $19.900) se ofrece con 3 nombres para medir el ángulo: "Portadas para cuadernos por materia" (variedad), "Kit para marcar cuadernos" (rapidez para papás) y "Portadas aesthetic y tiernas para cuadernos" (estilo).
+- Precio y contenido iguales: solo cambia cómo se ofrece. No cambiar el precio de uno solo mientras dure la prueba.
+- Temporada: la búsqueda arranca la primera semana de enero y hace pico entre finales de enero y comienzos de febrero.
+- Regla para escoger ganador: mínimo 30 visitas o 5 chats por ángulo. Antes de eso, "sin datos suficientes".
+
 ## 2026-12-22 — Tanda 4
 - Estadísticas: no se pudieron leer en esta corrida (el JSON de 30 y 90 días no fue accesible desde la sesión: el permiso de lectura no se respondió a tiempo y la red de la sesión no permite ese servidor). Sin datos nuevos.
 - Ninguna guía cumple todavía 14 días publicada salvo las del 14-dic (8 días): sin datos suficientes; no se cambia nada por esto.
