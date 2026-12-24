@@ -126,7 +126,7 @@ Si hay dos hermanos en el mismo colegio, usa un estilo para cada uno. Así no se
 
 ## Errores comunes y cómo arreglarlos
 
-- **El título no se lee.** Letra clara sobre fondo claro. Usa oscuro sobre claro o blanco sobre un color fuerte.
+- **El título no se lee.** Letra clara sobre fondo claro. Usa oscuro sobre claro o blanco sobre un color fuerte. Si te cuesta la letra, prueba el [falso lettering para títulos](/tu-empleado-ia-blog/blog/letras-bonitas-para-titulos/), que se hace con lápiz y esfero.
 - **Se corre la tinta al forrar.** Espera unos minutos a que seque antes de poner el papel contact.
 - **Quedan burbujas en el forro.** Despega solo una franja del papel contact y ve bajando con una regla.
 - **Usar personajes de moda.** En abril ya pasó la moda y el cuaderno sigue ahí. Un animal o un paisaje dura todo el año.

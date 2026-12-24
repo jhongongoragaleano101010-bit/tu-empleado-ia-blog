@@ -53,7 +53,7 @@ Divide la hoja en cuatro cuadros de esquinas redondas. En cada uno va un objeto 
 2. Deja libre la franja de arriba para el título y la de abajo para nombre y grado. Márcalas suave con lápiz.
 3. Dibuja en el centro el motivo principal: arcoíris, flor, cuadros o círculo.
 4. Pinta el fondo primero, luego las figuras y de último los detalles pequeños.
-5. Escribe el título con lápiz, revisa la ortografía y repásalo con el color oscuro.
+5. Escribe el título con lápiz, revisa la ortografía y repásalo con el color oscuro. Si quieres que se vea a mano, usa las [letras burbuja o el falso lettering](/tu-empleado-ia-blog/blog/letras-bonitas-para-titulos/).
 6. Pon tres o cuatro margaritas pequeñas en las esquinas y para ahí.
 
 **Ejemplo para Inglés:** fondo celeste, arcoíris azul, rosado y amarillo, y en el centro una burbuja con "Hi". Tres colores, un motivo y una palabra. Con eso basta.

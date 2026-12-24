@@ -50,7 +50,7 @@ Revisa primero la lista del colegio, porque algunos ya piden un color para cada 
 
 Tienes tres caminos:
 
-1. **A mano.** Traza un marco con regla, escribe el título con lápiz y repásalo con marcador. Haz primero todos los marcos y después todos los títulos.
+1. **A mano.** Traza un marco con regla, escribe el título con lápiz y repásalo con marcador (aquí tienes [8 estilos de letras bonitas para títulos](/tu-empleado-ia-blog/blog/letras-bonitas-para-titulos/) fáciles a mano). Haz primero todos los marcos y después todos los títulos.
 2. **Diseñarlas tú.** Canva tiene [plantillas de portadas de cuaderno](https://www.canva.com/es_co/portadas/plantillas/cuadernos/) que puedes editar. Toca ajustar cada materia.
 3. **Imprimir unas ya listas.** Es lo más rápido: escoges, imprimes y pegas.
 
