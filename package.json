@@ -10,5 +10,8 @@
   "dependencies": {
     "image-size": "^1.2.1",
     "marked": "^12.0.2"
+  },
+  "optionalDependencies": {
+    "@resvg/resvg-js": "^2.6.2"
   }
 }

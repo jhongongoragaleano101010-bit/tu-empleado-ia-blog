@@ -96,6 +96,7 @@ function layout({ title, description, canonical, body, schema, type = "website",
 <meta property="og:url" content="${u(canonical)}"><meta property="og:type" content="${type}"><meta property="og:locale" content="es_CO">
 ${image ? `<meta property="og:image" content="${u(image)}"><meta name="twitter:card" content="summary_large_image">` : ""}
 ${schemas.map(s => `<script type="application/ld+json">${JSON.stringify(s)}</script>`).join("\n")}
+${cfg.pinterestVerify ? `<meta name="p:domain_verify" content="${esc(cfg.pinterestVerify)}">` : ""}
 ${ADSENSE ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADSENSE)}" crossorigin="anonymous"></script>` : ""}
 <link rel="stylesheet" href="${u("/style.css")}">
 </head><body>
@@ -237,5 +238,7 @@ write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http:
   urls.map(([l, d, im]) => `<url><loc>${u(l)}</loc>${d ? `<lastmod>${d}</lastmod>` : ""}${(im || []).map(i => `<image:image><image:loc>${i}</image:loc></image:image>`).join("")}</url>`).join("") + `</urlset>`);
 write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${u("/sitemap.xml")}\n`);
 if (cfg.adsTxt) write("ads.txt", cfg.adsTxt + "\n");
+
+try { require("./tools/pines")({ posts, temporada: TEMPORADA, OUT, PUBLIC, u, TODAY }); } catch (e) { console.log("Pinterest omitido:", e.message); }
 
 console.log(`Sitio generado: ${posts.length} artículos, ${guias.length} guías`);

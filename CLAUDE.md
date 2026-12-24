@@ -11,6 +11,7 @@ Blog en español (Colombia) que atrae tráfico orgánico de Google y lo lleva al
 - **Este repositorio es PÚBLICO.** Nunca guardes aquí los PDF, el JSON de su contenido ni los links de Drive. Los PDF se generan en `/home/claude/pdfs/` (fuera del repositorio).
 
 - **Estadísticas**: el servicio `sync-catalogo` de Railway también mide visitas y clics al WhatsApp del blog y cruza los chats y pedidos del bot por guía. La tarea programada recibe en su mensaje el link del JSON de estadísticas (con su clave); léelo con WebFetch pidiendo el JSON completo tal cual. **Nunca escribas esa clave ni ese link en el repositorio.**
+- **Pinterest es automático**: `tools/pines.js` crea la imagen de cada artículo y los canales `pinterest-regreso-a-clases.xml` y `pinterest-negocios.xml`. No hay que hacer nada al publicar.
 - `investigacion/aprendizajes.md`: lo que se va aprendiendo de qué funciona (temas, formatos, precios, títulos).
 
 ## REGLAS DE CALIDAD Y SEO (aplican a todo lo que se publica)
