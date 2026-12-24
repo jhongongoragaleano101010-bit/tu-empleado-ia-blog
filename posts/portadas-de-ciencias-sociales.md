@@ -5,6 +5,8 @@ date: 2026-12-23
 keywords: portadas de sociales, portadas para sociales, portada de ciencias sociales, portadas de sociales para colorear
 oferta: portadas-para-cuadernos-por-materia
 imagen: /img/portadas-de-ciencias-sociales-para-cuadernos.jpg
+pin_titulo: "Portadas de sociales fáciles, con una gratis para colorear"
+pin_descripcion: "Portadas de cuadernos de sociales fáciles y bonitas. Un pueblo colombiano, mapas y chivas, y una portada gratis para imprimir y colorear."
 ---
 
 Para una portada de sociales funcionan tres cosas: un mapa, un paisaje de tu región o un globo terráqueo. Si quieres que se vea distinta a las del salón, dibuja algo de donde vives en vez del globo de siempre.

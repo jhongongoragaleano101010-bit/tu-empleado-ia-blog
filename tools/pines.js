@@ -13,9 +13,9 @@ function lineas(t, max, tam, negrita) {
 }
 function svg(p, i, PUBLIC) {
   const [fondo, acento] = COLORES[i % COLORES.length];
-  let tam = 84, L = lineas(p.title, 860, 84, 1);
-  if (L.length > 4) { tam = 72; L = lineas(p.title, 860, 72, 1); }
-  if (L.length > 5) { tam = 60; L = lineas(p.title, 860, 60, 1); }
+  let tam = 84, L = lineas((p.pin_titulo || p.title), 860, 84, 1);
+  if (L.length > 4) { tam = 72; L = lineas((p.pin_titulo || p.title), 860, 72, 1); }
+  if (L.length > 5) { tam = 60; L = lineas((p.pin_titulo || p.title), 860, 60, 1); }
   const alto = tam * 1.18, y0 = 120 + tam * 0.8;
   let s = L.map((l, k) => `<text x="70" y="${y0 + k * alto}" font-size="${tam}" font-weight="700" fill="#fff">${x(l)}</text>`).join("");
   const top = y0 + (L.length - 1) * alto + 60, fin = 1360, caja = (X, Y, W, H) => `<rect x="${X}" y="${Y}" width="${W}" height="${H}" rx="24" fill="#fff"/>`;
@@ -62,7 +62,7 @@ module.exports = function ({ posts, temporada, OUT, PUBLIC, u, TODAY }) {
       if (/navidad|bunuelos/.test(p.slug) && !navidad) return;
       const l = u(`/blog/${p.slug}/`), im = u(`/pines/${p.slug}.png`);
       items[temporada.includes(p.slug) || /cuaderno|portadas|utiles|colegio|escolar/.test(p.slug) ? "regreso-a-clases" : "negocios"].push(
-        `<item><title>${x(p.title)}</title><link>${l}</link><guid isPermaLink="true">${l}</guid><description>${x(p.description)}</description><pubDate>${new Date((p.date || TODAY) + "T12:00:00-05:00").toUTCString()}</pubDate><enclosure url="${im}" length="${png.length}" type="image/png"/><media:content url="${im}" medium="image" type="image/png" width="1000" height="1500"/></item>`);
+        `<item><title>${x(p.pin_titulo || p.title)}</title><link>${l}</link><guid isPermaLink="true">${l}</guid><description>${x(p.pin_descripcion || p.description)}</description><pubDate>${new Date((p.date || TODAY) + "T12:00:00-05:00").toUTCString()}</pubDate><enclosure url="${im}" length="${png.length}" type="image/png"/><media:content url="${im}" medium="image" type="image/png" width="1000" height="1500"/></item>`);
     } catch (e) { console.log("Pin sin crear:", p.slug, e.message); }
   });
   for (const [n, t] of [["regreso-a-clases", "Portadas y cuadernos para el colegio"], ["negocios", "Ideas para emprender y vender en Colombia"]])

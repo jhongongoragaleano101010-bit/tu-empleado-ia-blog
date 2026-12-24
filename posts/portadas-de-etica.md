@@ -5,6 +5,8 @@ date: 2026-12-23
 keywords: portadas de ética, portadas para ética, portada de ética y valores, portadas de ética fáciles
 oferta: portadas-para-cuadernos-por-materia
 imagen: /img/portadas-de-etica-para-cuadernos.jpg
+pin_titulo: "Portadas de ética fáciles, con una gratis para colorear"
+pin_descripcion: "Portadas de cuadernos de ética fáciles y bonitas. Manos y corazones con valores, y una portada gratis para imprimir y colorear."
 ---
 
 La portada de ética se resuelve con manos y un corazón. Es fácil porque puedes calcar tu propia mano, y muestra de una vez de qué trata la materia: cómo nos tratamos.

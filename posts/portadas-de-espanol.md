@@ -5,6 +5,8 @@ date: 2026-12-23
 keywords: portadas de español, portadas para español, portada de español para cuaderno, portadas de español para colorear
 oferta: portadas-para-cuadernos-por-materia
 imagen: /img/portadas-de-espanol-para-cuadernos.jpg
+pin_titulo: "Portadas de español fáciles, con una gratis para colorear"
+pin_descripcion: "Portadas de cuadernos de español fáciles y bonitas. Un libro abierto con letras, paso a paso, y una portada gratis para imprimir y colorear."
 ---
 
 La portada de español más fácil es un libro abierto con letras saliendo. Se entiende sin leer el título, se dibuja con cinco líneas y deja espacio para escribir nombre y grado.

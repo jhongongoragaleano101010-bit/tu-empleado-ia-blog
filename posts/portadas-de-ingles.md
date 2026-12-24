@@ -5,6 +5,8 @@ date: 2026-12-23
 keywords: portadas de inglés, portadas para inglés, portada de inglés para cuaderno, portadas de inglés fáciles
 oferta: portadas-para-cuadernos-por-materia
 imagen: /img/portadas-de-ingles-para-cuadernos.jpg
+pin_titulo: "Portadas de inglés fáciles, con una gratis para colorear"
+pin_descripcion: "Portadas de cuadernos de inglés fáciles y bonitas. Burbujas con frases cortas y vocabulario por grado, y una portada gratis para imprimir y colorear."
 ---
 
 La portada de inglés más fácil son burbujas de conversación con frases cortas. No necesitas saber dibujar, llena bien la hoja y de paso el niño practica lo que ya sabe decir.

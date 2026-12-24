@@ -6,6 +6,8 @@ keywords: marcar cuadernos, cómo marcar cuadernos, plantillas para marcar cuade
 producto: Kit para marcar cuadernos
 precio: $19.900
 producto_resumen: 141 páginas en PDF: 12 materias con 3 estilos cada una, a color y para colorear, más separadores, etiquetas, stickers, calendario 2027 y planeador.
+pin_titulo: "Ideas para marcar cuadernos fáciles y bonitas"
+pin_descripcion: "Ideas para marcar cuadernos paso a paso: portadas de cuadernos, márgenes, etiquetas y una lista de útiles gratis para imprimir."
 ---
 
 Para marcar cuadernos rápido, no los hagas uno por uno. Trabaja en serie: primero defines un color por materia, luego imprimes o dibujas todas las portadas, después recortas todas, las pegas y al final forras. Así no sacas y guardas los mismos materiales diez veces.

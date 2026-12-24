@@ -5,6 +5,8 @@ date: 2026-12-23
 keywords: portadas de ciencias naturales, portadas para ciencias naturales, portada de naturales, portadas de biología
 oferta: portadas-para-cuadernos-por-materia
 imagen: /img/portadas-de-ciencias-naturales-para-cuadernos.jpg
+pin_titulo: "Portadas de ciencias naturales fáciles, con una gratis para colorear"
+pin_descripcion: "Portadas de cuadernos de ciencias naturales fáciles y bonitas. Una rana paso a paso, hojas y frailejones, y una portada gratis para imprimir y colorear."
 ---
 
 Para ciencias naturales escoge un solo ser vivo y dibújalo grande: una rana, una hoja o un frailejón. Se ve mejor que meter en la misma hoja el sol, la vaca, el volcán y la célula.

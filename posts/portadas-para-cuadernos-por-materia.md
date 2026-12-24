@@ -6,13 +6,15 @@ keywords: portadas para cuadernos, portadas de cuadernos, portadas para cuaderno
 producto: Portadas para cuadernos por materia
 precio: $19.900
 producto_resumen: 141 páginas en PDF: 12 materias con 3 estilos cada una, a color y para colorear, más separadores, etiquetas, stickers, calendario 2027 y planeador.
+pin_titulo: "Portadas de cuadernos por materia, fáciles y para imprimir"
+pin_descripcion: "Portadas de cuadernos para 12 materias: matemáticas, español, inglés, sociales y más. Ideas fáciles y bonitas, y una gratis para imprimir y colorear."
 ---
 
 Una buena portada de cuaderno tiene cuatro cosas: el nombre de la materia bien grande, un dibujo que la identifique, espacio para nombre y grado, y máximo cuatro colores. Con eso se reconoce de lejos y no se ve recargada.
 
-Aquí tienes ideas para 12 materias, con tres estilos por cada una, y una portada gratis para imprimir y colorear.
+Aquí tienes ideas de portadas de cuadernos para 12 materias, con tres estilos por cada una, y una portada gratis para imprimir y colorear.
 
-## Portadas por materia: 12 ideas con dibujo
+## Portadas de cuadernos por materia: 12 ideas con dibujo
 
 ### Portadas de Ciencias Sociales
 

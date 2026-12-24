@@ -6,6 +6,8 @@ keywords: portadas aesthetic, portadas para niñas, portadas de cuadernos aesthe
 producto: Portadas aesthetic y tiernas para cuadernos
 precio: $19.900
 producto_resumen: 141 páginas en PDF: 12 materias con 3 estilos cada una, a color y para colorear, más separadores, etiquetas, stickers, calendario 2027 y planeador.
+pin_titulo: "Portadas de cuadernos aesthetic: ideas fáciles y bonitas"
+pin_descripcion: "Portadas de cuadernos aesthetic con flores, arcoíris y colores suaves. Paletas con códigos de color y una portada gratis para colorear."
 ---
 
 Una portada aesthetic se logra con tres decisiones: una paleta de tres o cuatro tonos suaves, un solo motivo repetido (flores, arcoíris o cuadros) y una letra gruesa y redonda para el título. Lo demás es dejar espacio vacío.

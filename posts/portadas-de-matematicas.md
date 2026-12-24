@@ -5,6 +5,8 @@ date: 2026-12-23
 keywords: portadas de matemáticas, portadas para matemáticas, portada de matemáticas fácil, portadas de matemáticas para imprimir
 oferta: portadas-para-cuadernos-por-materia
 imagen: /img/portadas-de-matematicas-para-cuadernos.jpg
+pin_titulo: "Portadas de matemáticas fáciles, con una gratis para colorear"
+pin_descripcion: "Portadas de cuadernos de matemáticas fáciles y bonitas. Un patrón geométrico hecho con regla, y una portada gratis para imprimir y colorear."
 ---
 
 Matemáticas es la portada más agradecida para quien no sabe dibujar, porque todo se traza con regla y compás. Un patrón de cuadros con figuras adentro queda parejo y llena la hoja sin esfuerzo.

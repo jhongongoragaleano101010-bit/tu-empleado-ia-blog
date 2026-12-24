@@ -2,6 +2,12 @@
 
 La tarea de cada 3 días escribe aquí arriba una entrada con fecha después de revisar las estadísticas. No borrar entradas viejas.
 
+## 2026-12-23 — Pinterest Trends Colombia (trends.pinterest.com, país Colombia)
+- "portadas de cuadernos" se busca unas 11 veces más que "portadas para cuadernos" (100 frente a 9, hacia el 1 de febrero). En Pinterest se usa la primera; en Google se deja "portadas para cuadernos".
+- Por materia (misma escala): inglés 12, español 11, matemáticas 10, sociales 9, ética 4, naturales 2. "Portadas de cuadernos aesthetic" 9, "ideas para marcar cuadernos" 9.
+- Sube a comienzos de enero, se dispara a mitad de mes y el pico es hacia el 1 de febrero.
+- `pin_titulo` y `pin_descripcion` en el frontmatter cambian el texto solo en Pinterest.
+
 ## 2026-12-23 — Auditoría SEO
 - Indexación: 3 páginas en Google de 26. El sitemap sale "No se ha podido obtener" sin fecha de lectura; el archivo es válido. Mientras siga así, las páginas se piden a mano y se enlazan desde la portada.
 - Regla nueva: cada página nueva sale con mínimo 3 enlaces desde otros artículos relacionados, título de máximo 60 caracteres (la marca se quita sola si no cabe) e imágenes con texto alternativo.
