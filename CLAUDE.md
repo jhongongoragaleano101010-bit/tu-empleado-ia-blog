@@ -41,6 +41,7 @@ Hay dos tareas programadas. Cada una dice al inicio cuál le toca.
 1. Busca qué está buscando la gente en Colombia que **se pueda vender como guía PDF de $9.900 a $19.900**: Google Trends (geo=CO; "Tendencias actuales" y Explorar con consultas relacionadas y en aumento) y búsquedas web de preguntas reales ("cómo…", "plantilla…", "recetas para vender…", "requisitos para…", "ideas de negocio…").
 2. **Sí sirve** (intención de compra, problema concreto, dinero, trabajo o tiempo en juego): recetas o productos para vender, emprendimientos desde casa, plantillas (Excel, cotizaciones, inventarios, contratos simples de servicios), conseguir trabajo, aprender una habilidad práctica (inglés básico para trabajo, Excel, Canva, IA), organizar finanzas personales básicas, preparar una temporada (Navidad, regreso a clases, Día de la Madre), manualidades para vender, cuidados del hogar o mascotas sin temas médicos.
 3. **No sirve, descártalo**: noticias, famosos, fútbol y deportes, farándula, política, elecciones, lotería y apuestas, crimen, salud, medicamentos, dietas o bajar de peso, asesoría legal o tributaria (declaración de renta, demandas), inversiones o cripto, trámites cuyas reglas cambian seguido, y cualquier cosa que no se pueda enseñar con un PDF.
+   **Pinterest cuenta igual que Google.** Antes de elegir tema lee `investigacion/pinterest.md`: trae lo que busca la gente en Pinterest Colombia (se actualiza cada 3 días). Prefiere temas que tengan señal en los dos; si uno solo es fuerte en Pinterest y se puede vender como guía, también sirve. Si tienes navegador, compruébalo en https://trends.pinterest.com/?country=CO ; si no, usa ese archivo y no inventes datos de Pinterest.
 4. Agrega 3 a 8 filas nuevas a la tabla de `investigacion/tendencias.md` (fecha de hoy, búsqueda, señal concreta que viste, por qué se vende). No repitas filas que ya estén.
 
 ### B. Publicar el artículo del día
@@ -63,6 +64,8 @@ title: ...
 description: ...
 date: AAAA-MM-DD   (hoy, zona America/Bogota)
 keywords: principal, secundaria, secundaria
+pin_titulo: "..."        (opcional: la frase como la buscan en Pinterest, si es distinta a la de Google; máximo ~60 caracteres)
+pin_descripcion: "..."   (opcional: 1 o 2 frases con esas palabras)
 ---
 ```
 
@@ -80,7 +83,7 @@ keywords: principal, secundaria, secundaria
 - Escribe arriba en `investigacion/aprendizajes.md` una entrada con la fecha: qué funciona mejor, qué peor y qué vas a probar en esta tanda. Guarda el historial; no borres entradas viejas.
 
 ### 1. Elegir 3 temas
-- Lee `investigacion/tendencias.md` y `investigacion/catalogo.json`. Elige los 3 temas con más señal de búsqueda e intención de compra que **no** estén en el catálogo. Mejor si son distintos entre sí (no 3 de recetas).
+- Lee `investigacion/tendencias.md`, `investigacion/pinterest.md` y `investigacion/catalogo.json`. Elige los 3 temas con más señal de búsqueda e intención de compra que **no** estén en el catálogo. Mejor si son distintos entre sí (no 3 de recetas).
 - Aplica las mismas reglas de "sí sirve / no sirve" de la tarea diaria.
 - **Variaciones (para encontrar qué le gusta al público)**: cada guía lleva una `variante` con 4 dimensiones:
   - `tema`: recetas-para-vender, negocio-desde-casa, plantillas, empleo, habilidad-practica, temporada, hogar, finanzas-basicas, ia-para-negocios.
