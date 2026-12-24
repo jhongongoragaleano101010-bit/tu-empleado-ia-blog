@@ -132,7 +132,7 @@ Funciona con la versión gratis. Si no sabes qué plan te sirve, mira [cómo usa
 
 ## Marca los cuadernos sin pagar de más
 
-Marcar todo desde el primer día evita reponer útiles perdidos. Tienes una lista de útiles gratis para imprimir y el orden completo en [cómo marcar cuadernos paso a paso](/tu-empleado-ia-blog/blog/como-marcar-cuadernos/). Si necesitas ideas de dibujo, mira estas [portadas para cuadernos por materia](/tu-empleado-ia-blog/blog/portadas-para-cuadernos-por-materia/), con una gratis para colorear. Imprimir en blanco y negro para que el niño la coloree sale más barato que imprimir a color.
+Marcar todo desde el primer día evita reponer útiles perdidos. Tienes una lista de útiles gratis para imprimir y el orden completo en [cómo marcar cuadernos paso a paso](/tu-empleado-ia-blog/blog/como-marcar-cuadernos/). Si necesitas ideas de dibujo, mira estas [portadas de cuadernos por materia](/tu-empleado-ia-blog/blog/portadas-para-cuadernos-por-materia/), con una gratis para colorear. Imprimir en blanco y negro para que el niño la coloree sale más barato que imprimir a color.
 
 ## Preguntas frecuentes
 

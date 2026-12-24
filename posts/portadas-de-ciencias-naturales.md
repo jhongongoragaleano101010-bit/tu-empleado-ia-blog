@@ -62,4 +62,4 @@ Si van en un solo cuaderno, usa un paisaje. Si son tres, dale un color y un sím
 
 Verde menta, turquesa o verde oscuro, con un acento amarillo.
 
-¿Te faltan otras materias? Mira también [ética](/tu-empleado-ia-blog/blog/portadas-de-etica/), [español](/tu-empleado-ia-blog/blog/portadas-de-espanol/), [sociales](/tu-empleado-ia-blog/blog/portadas-de-ciencias-sociales/), o la colección completa de [portadas para cuadernos por materia](/tu-empleado-ia-blog/blog/portadas-para-cuadernos-por-materia/). Para forrar y poner etiquetas sin burbujas, sigue el [paso a paso para marcar cuadernos](/tu-empleado-ia-blog/blog/como-marcar-cuadernos/).
+¿Te faltan otras materias? Mira también [ética](/tu-empleado-ia-blog/blog/portadas-de-etica/), [español](/tu-empleado-ia-blog/blog/portadas-de-espanol/), [sociales](/tu-empleado-ia-blog/blog/portadas-de-ciencias-sociales/), o la colección completa de [portadas de cuadernos por materia](/tu-empleado-ia-blog/blog/portadas-para-cuadernos-por-materia/). Para forrar y poner etiquetas sin burbujas, sigue el [paso a paso para marcar cuadernos](/tu-empleado-ia-blog/blog/como-marcar-cuadernos/).

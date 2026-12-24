@@ -1,8 +1,8 @@
 ---
-title: "Portadas para cuadernos por materia: fáciles y para imprimir"
-description: Portadas para cuadernos por materia con ideas fáciles, a color y para colorear: sociales, español, inglés, matemáticas y más. Incluye una gratis para imprimir.
+title: "Portadas de cuadernos por materia: fáciles y para imprimir"
+description: Portadas de cuadernos por materia con ideas fáciles, a color y para colorear: sociales, español, inglés, matemáticas y más. Incluye una gratis para imprimir.
 date: 2026-12-23
-keywords: portadas para cuadernos, portadas de cuadernos, portadas para cuadernos por materia, portadas para imprimir, portadas para colorear
+keywords: portadas de cuadernos, portadas para cuadernos, portadas para cuadernos por materia, portadas para imprimir, portadas para colorear
 producto: Portadas para cuadernos por materia
 precio: $19.900
 producto_resumen: 141 páginas en PDF: 12 materias con 3 estilos cada una, a color y para colorear, más separadores, etiquetas, stickers, calendario 2027 y planeador.

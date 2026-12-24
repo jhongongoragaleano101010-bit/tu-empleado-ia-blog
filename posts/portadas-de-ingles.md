@@ -62,4 +62,4 @@ No. Es lo que más se repite. Las burbujas se hacen más rápido y se ven más l
 
 Morado, celeste o rosado. Si las burbujas van claras, el fondo va oscuro.
 
-¿Te faltan otras materias? Mira también [matemáticas](/tu-empleado-ia-blog/blog/portadas-de-matematicas/), [ciencias naturales](/tu-empleado-ia-blog/blog/portadas-de-ciencias-naturales/), [ética](/tu-empleado-ia-blog/blog/portadas-de-etica/), o la colección completa de [portadas para cuadernos por materia](/tu-empleado-ia-blog/blog/portadas-para-cuadernos-por-materia/). Para forrar y poner etiquetas sin burbujas, sigue el [paso a paso para marcar cuadernos](/tu-empleado-ia-blog/blog/como-marcar-cuadernos/).
+¿Te faltan otras materias? Mira también [matemáticas](/tu-empleado-ia-blog/blog/portadas-de-matematicas/), [ciencias naturales](/tu-empleado-ia-blog/blog/portadas-de-ciencias-naturales/), [ética](/tu-empleado-ia-blog/blog/portadas-de-etica/), o la colección completa de [portadas de cuadernos por materia](/tu-empleado-ia-blog/blog/portadas-para-cuadernos-por-materia/). Para forrar y poner etiquetas sin burbujas, sigue el [paso a paso para marcar cuadernos](/tu-empleado-ia-blog/blog/como-marcar-cuadernos/).

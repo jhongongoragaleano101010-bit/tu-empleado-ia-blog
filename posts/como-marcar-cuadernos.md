@@ -54,7 +54,7 @@ Tienes tres caminos:
 2. **Diseñarlas tú.** Canva tiene [plantillas de portadas de cuaderno](https://www.canva.com/es_co/portadas/plantillas/cuadernos/) que puedes editar. Toca ajustar cada materia.
 3. **Imprimir unas ya listas.** Es lo más rápido: escoges, imprimes y pegas.
 
-Si tienes tiempo y quieres ideas de dibujo, mira estas [portadas para cuadernos por materia](/tu-empleado-ia-blog/blog/portadas-para-cuadernos-por-materia/).
+Si tienes tiempo y quieres ideas de dibujo, mira estas [portadas de cuadernos por materia](/tu-empleado-ia-blog/blog/portadas-para-cuadernos-por-materia/).
 
 También puedes pedirle una a una IA que haga imágenes:
 

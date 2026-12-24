@@ -62,4 +62,4 @@ Tres figuras grandes con cara: círculo, cuadrado y triángulo, cada una de un c
 
 Azul o lila. Contrastan bien con el rojo de español y el verde de naturales.
 
-¿Te faltan otras materias? Mira también [ciencias naturales](/tu-empleado-ia-blog/blog/portadas-de-ciencias-naturales/), [ética](/tu-empleado-ia-blog/blog/portadas-de-etica/), [español](/tu-empleado-ia-blog/blog/portadas-de-espanol/), o la colección completa de [portadas para cuadernos por materia](/tu-empleado-ia-blog/blog/portadas-para-cuadernos-por-materia/). Para forrar y poner etiquetas sin burbujas, sigue el [paso a paso para marcar cuadernos](/tu-empleado-ia-blog/blog/como-marcar-cuadernos/).
+¿Te faltan otras materias? Mira también [ciencias naturales](/tu-empleado-ia-blog/blog/portadas-de-ciencias-naturales/), [ética](/tu-empleado-ia-blog/blog/portadas-de-etica/), [español](/tu-empleado-ia-blog/blog/portadas-de-espanol/), o la colección completa de [portadas de cuadernos por materia](/tu-empleado-ia-blog/blog/portadas-para-cuadernos-por-materia/). Para forrar y poner etiquetas sin burbujas, sigue el [paso a paso para marcar cuadernos](/tu-empleado-ia-blog/blog/como-marcar-cuadernos/).

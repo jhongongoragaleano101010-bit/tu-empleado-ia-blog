@@ -62,4 +62,4 @@ No siempre van juntas. Para religión usa una paloma, una vela o una iglesia, se
 
 Naranja, coral o durazno. Son cálidos y casi ninguna otra materia los usa.
 
-¿Te faltan otras materias? Mira también [español](/tu-empleado-ia-blog/blog/portadas-de-espanol/), [sociales](/tu-empleado-ia-blog/blog/portadas-de-ciencias-sociales/), [inglés](/tu-empleado-ia-blog/blog/portadas-de-ingles/), o la colección completa de [portadas para cuadernos por materia](/tu-empleado-ia-blog/blog/portadas-para-cuadernos-por-materia/). Para forrar y poner etiquetas sin burbujas, sigue el [paso a paso para marcar cuadernos](/tu-empleado-ia-blog/blog/como-marcar-cuadernos/).
+¿Te faltan otras materias? Mira también [español](/tu-empleado-ia-blog/blog/portadas-de-espanol/), [sociales](/tu-empleado-ia-blog/blog/portadas-de-ciencias-sociales/), [inglés](/tu-empleado-ia-blog/blog/portadas-de-ingles/), o la colección completa de [portadas de cuadernos por materia](/tu-empleado-ia-blog/blog/portadas-para-cuadernos-por-materia/). Para forrar y poner etiquetas sin burbujas, sigue el [paso a paso para marcar cuadernos](/tu-empleado-ia-blog/blog/como-marcar-cuadernos/).

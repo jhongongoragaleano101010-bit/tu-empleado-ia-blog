@@ -92,7 +92,7 @@ Guarda la imagen e imprímela en hoja carta. Se ve muy bien con colores pastel.
 - **Llenar todos los espacios.** El vacío hace parte del diseño.
 - **Marcadores muy intensos.** Prueba primero en una hoja aparte.
 
-¿Quieres ver más estilos? Están todas las [portadas para cuadernos por materia](/tu-empleado-ia-blog/blog/portadas-para-cuadernos-por-materia/). Y para dejar listos todos los cuadernos en orden, sigue el [paso a paso para marcar cuadernos](/tu-empleado-ia-blog/blog/como-marcar-cuadernos/).
+¿Quieres ver más estilos? Están todas las [portadas de cuadernos por materia](/tu-empleado-ia-blog/blog/portadas-para-cuadernos-por-materia/). Y para dejar listos todos los cuadernos en orden, sigue el [paso a paso para marcar cuadernos](/tu-empleado-ia-blog/blog/como-marcar-cuadernos/).
 
 ## Preguntas frecuentes
 

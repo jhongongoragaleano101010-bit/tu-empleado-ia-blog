@@ -62,4 +62,4 @@ Como aparezca en el horario del colegio. Si imprimes una portada y el nombre no 
 
 Rojo, fucsia o rosado se distinguen del azul de matemáticas y del verde de naturales.
 
-¿Te faltan otras materias? Mira también [sociales](/tu-empleado-ia-blog/blog/portadas-de-ciencias-sociales/), [inglés](/tu-empleado-ia-blog/blog/portadas-de-ingles/), [matemáticas](/tu-empleado-ia-blog/blog/portadas-de-matematicas/), o la colección completa de [portadas para cuadernos por materia](/tu-empleado-ia-blog/blog/portadas-para-cuadernos-por-materia/). Para forrar y poner etiquetas sin burbujas, sigue el [paso a paso para marcar cuadernos](/tu-empleado-ia-blog/blog/como-marcar-cuadernos/).
+¿Te faltan otras materias? Mira también [sociales](/tu-empleado-ia-blog/blog/portadas-de-ciencias-sociales/), [inglés](/tu-empleado-ia-blog/blog/portadas-de-ingles/), [matemáticas](/tu-empleado-ia-blog/blog/portadas-de-matematicas/), o la colección completa de [portadas de cuadernos por materia](/tu-empleado-ia-blog/blog/portadas-para-cuadernos-por-materia/). Para forrar y poner etiquetas sin burbujas, sigue el [paso a paso para marcar cuadernos](/tu-empleado-ia-blog/blog/como-marcar-cuadernos/).

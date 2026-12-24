@@ -3,7 +3,7 @@
 La tarea de cada 3 días escribe aquí arriba una entrada con fecha después de revisar las estadísticas. No borrar entradas viejas.
 
 ## 2026-12-23 — Pinterest Trends Colombia (trends.pinterest.com, país Colombia)
-- "portadas de cuadernos" se busca unas 11 veces más que "portadas para cuadernos" (100 frente a 9, hacia el 1 de febrero). En Pinterest se usa la primera; en Google se deja "portadas para cuadernos".
+- "portadas de cuadernos" se busca unas 11 veces más que "portadas para cuadernos" (100 frente a 9, hacia el 1 de febrero). En Google también gana: 100 frente a 69 en el pico de enero. Se usa "portadas de cuadernos" en los dos.
 - Por materia (misma escala): inglés 12, español 11, matemáticas 10, sociales 9, ética 4, naturales 2. "Portadas de cuadernos aesthetic" 9, "ideas para marcar cuadernos" 9.
 - Sube a comienzos de enero, se dispara a mitad de mes y el pico es hacia el 1 de febrero.
 - `pin_titulo` y `pin_descripcion` en el frontmatter cambian el texto solo en Pinterest.
