@@ -94,7 +94,7 @@ por $[valor]. Separado te sale en $[valor]. Te lo llevamos a [zona].
 Úsalo entre el [fecha] y el [fecha]. Solo muestra este mensaje.
 ```
 
-No mandes más de uno o dos mensajes por semana al mismo cliente. Para escribir más mensajes con tu tono, usa estos [prompts para vender por WhatsApp](/tu-empleado-ia-blog/blog/prompts-para-vender-por-whatsapp/). Y si tus clientes también sufren la cuesta, esta guía para [organizar el presupuesto de enero](/tu-empleado-ia-blog/blog/cuesta-de-enero-presupuesto/) te ayuda a entender por qué compran menos y qué priorizan.
+No mandes más de uno o dos mensajes por semana al mismo cliente. Para escribir más mensajes con tu tono, usa estos [prompts para vender por WhatsApp](/tu-empleado-ia-blog/blog/prompts-para-vender-por-whatsapp/). Y si tus clientes también sufren la cuesta, esta guía para [organizar el presupuesto de enero](/tu-empleado-ia-blog/blog/cuesta-de-enero-presupuesto/) te ayuda a entender por qué compran menos y qué priorizan. Y para planear lo que viene después de enero, revisa el [calendario comercial 2027 con festivos y fechas para vender](/tu-empleado-ia-blog/blog/calendario-comercial-2027/).
 
 ### Prompt para adaptar las promociones a tu negocio
 

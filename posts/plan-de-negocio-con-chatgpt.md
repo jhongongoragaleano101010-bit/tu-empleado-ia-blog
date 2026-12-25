@@ -154,7 +154,7 @@ No. Todo lo de este artículo funciona en la versión gratis. Si usas mucho la h
 3. Corre los prompts 6 a 8 y quédate con el plan de 90 días (1 hora).
 4. Imprime o guarda la tabla de punto de equilibrio y el plan de 90 días donde los veas.
 
-Si ya tienes clientes que te piden precios, sigue con la [plantilla para hacer una cotización](/tu-empleado-ia-blog/blog/como-hacer-una-cotizacion/). Y para no quedarte quieto en el mes más flojo, mira las [promociones para vender en enero con números](/tu-empleado-ia-blog/blog/promociones-para-vender-en-enero/).
+Si ya tienes clientes que te piden precios, sigue con la [plantilla para hacer una cotización](/tu-empleado-ia-blog/blog/como-hacer-una-cotizacion/). Y para no quedarte quieto en el mes más flojo, mira las [promociones para vender en enero con números](/tu-empleado-ia-blog/blog/promociones-para-vender-en-enero/). Para ponerle fechas a tus metas, usa el [calendario comercial 2027 con las fechas que más venden](/tu-empleado-ia-blog/blog/calendario-comercial-2027/).
 
 ## Preguntas frecuentes
 
