@@ -143,7 +143,7 @@ Si quieres más mensajes listos, mira estos [prompts para vender por WhatsApp](/
 
 Para vender comida preparada puede haber requisitos sanitarios en tu municipio, como el curso de manipulación de alimentos. Pregunta en la secretaría de salud de tu ciudad antes de crecer.
 
-En los días calientes entre semana puedes vender también [paletas caseras con costos calculados](/tu-empleado-ia-blog/blog/paletas-y-helados-caseros-para-vender/). Y si vas a pedir plata prestada o a buscar socio, arma primero tu [plan de negocio con ChatGPT](/tu-empleado-ia-blog/blog/plan-de-negocio-con-chatgpt/). Las fechas de 2027 en que más se piden desayunos (Día de la Mujer, de la Madre, del Padre y Amor y Amistad) están en el [calendario comercial 2027](/tu-empleado-ia-blog/blog/calendario-comercial-2027/).
+En los días calientes entre semana puedes vender también [paletas caseras con costos calculados](/tu-empleado-ia-blog/blog/paletas-y-helados-caseros-para-vender/). Y si vas a pedir plata prestada o a buscar socio, arma primero tu [plan de negocio con ChatGPT](/tu-empleado-ia-blog/blog/plan-de-negocio-con-chatgpt/). Para el 14 de febrero, que en 2027 cae domingo, combina el desayuno con otros [detalles de San Valentín para vender](/tu-empleado-ia-blog/blog/detalles-de-san-valentin-para-vender/). Las fechas de 2027 en que más se piden desayunos (Día de la Mujer, de la Madre, del Padre y Amor y Amistad) están en el [calendario comercial 2027](/tu-empleado-ia-blog/blog/calendario-comercial-2027/).
 
 ## Preguntas frecuentes
 

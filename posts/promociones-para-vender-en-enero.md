@@ -75,7 +75,7 @@ En 2027, el 1 de enero cae viernes y el festivo de Reyes Magos pasa al lunes 11 
 | 18 al 24 de enero | La semana más floja | Día fijo y tarjeta de sellos |
 | 25 al 31 de enero | Fin de mes | Bono para la próxima compra |
 
-Las fechas de regreso a clases cambian por ciudad y colegio: confírmalas en tu zona. El bono de la última semana es clave porque le da al cliente una razón para volver en febrero.
+Las fechas de regreso a clases cambian por ciudad y colegio: confírmalas en tu zona. El bono de la última semana es clave porque le da al cliente una razón para volver en febrero, justo cuando arrancan las [ventas de San Valentín con detalles y costos](/tu-empleado-ia-blog/blog/detalles-de-san-valentin-para-vender/).
 
 ## Mensajes listos para WhatsApp
 

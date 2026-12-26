@@ -73,7 +73,7 @@ Black Friday es el viernes siguiente al Día de Acción de Gracias de Estados Un
 
 ### Dos datos que te ayudan a decidir
 
-- En San Valentín 2026, Tiendanube reportó que los productos vendidos subieron 24% frente a los 10 días anteriores, y que lo más vendido a inicios de febrero fueron perfumes, juegos de cartas, combos aromáticos, pósters y ramos de flores de crochet. El medio de pago más usado fue la transferencia (33%), seguido del efectivo (18%) ([Portafolio](https://www.portafolio.co/negocios/comercio/sna-valentin-el-amor-y-los-reglos-en-que-gastan-las-personas-mas-y-como-prefieren-pagar-488330)). Ten tu Nequi o llave a la mano.
+- En San Valentín 2026, Tiendanube reportó que los productos vendidos subieron 24% frente a los 10 días anteriores, y que lo más vendido a inicios de febrero fueron perfumes, juegos de cartas, combos aromáticos, pósters y ramos de flores de crochet. El medio de pago más usado fue la transferencia (33%), seguido del efectivo (18%) ([Portafolio](https://www.portafolio.co/negocios/comercio/sna-valentin-el-amor-y-los-reglos-en-que-gastan-las-personas-mas-y-como-prefieren-pagar-488330)). Ten tu Nequi o llave a la mano. Ideas, costos y mensajes de preventa en [detalles de San Valentín para vender](/tu-empleado-ia-blog/blog/detalles-de-san-valentin-para-vender/).
 - En la semana del Día de la Mujer 2026, la compra promedio en línea en Colombia fue de $140.273 con 2,4 productos por pedido, según datos de Tiendanube citados por [El Colombiano](https://www.elcolombiano.com/negocios/dia-de-la-mujer-ventas-online-en-antioquia-2026-MC34277218). Armar combos de 2 o 3 productos tiene sentido.
 
 ## Ejemplo: cómo planear el Día de la Madre 2027
