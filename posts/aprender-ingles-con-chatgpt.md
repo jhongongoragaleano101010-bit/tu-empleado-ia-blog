@@ -116,7 +116,7 @@ Simula una entrevista para un cargo de [agente bilingüe / recepcionista de hote
 Con base en todo este chat, haz un resumen de mi progreso: qué ya domino, qué errores sigo cometiendo y qué debo practicar la próxima semana.
 ```
 
-Para la parte de la entrevista, complementa con las [12 preguntas de entrevista de trabajo con respuestas](/tu-empleado-ia-blog/blog/como-pasar-entrevista-de-trabajo/): muchas son las mismas que te hacen en inglés.
+Para la parte de la entrevista, complementa con las [12 preguntas de entrevista de trabajo con respuestas](/tu-empleado-ia-blog/blog/como-pasar-entrevista-de-trabajo/): muchas son las mismas que te hacen en inglés. Si buscas vacantes bilingües, deja listo tu [perfil de LinkedIn con ChatGPT](/tu-empleado-ia-blog/blog/perfil-de-linkedin-con-chatgpt/) para que los reclutadores te encuentren.
 
 ## Ejemplo real de corrección
 

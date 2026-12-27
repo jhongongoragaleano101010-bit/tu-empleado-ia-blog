@@ -101,7 +101,7 @@ Buenas tardes, [nombre]. Gracias por su tiempo hoy en la entrevista para [cargo]
 
 Si pasa el plazo que te dieron, espera dos días hábiles y manda un solo mensaje de seguimiento. Mientras tanto, sigue aplicando a otras ofertas.
 
-Si la vacante pide inglés, este [plan de 30 días para practicar inglés con ChatGPT](/tu-empleado-ia-blog/blog/aprender-ingles-con-chatgpt/) trae simulacros de entrevista.
+Si la vacante pide inglés, este [plan de 30 días para practicar inglés con ChatGPT](/tu-empleado-ia-blog/blog/aprender-ingles-con-chatgpt/) trae simulacros de entrevista. Y para que te llamen a más entrevistas, arma tu [perfil de LinkedIn con ChatGPT con estos 7 prompts](/tu-empleado-ia-blog/blog/perfil-de-linkedin-con-chatgpt/).
 
 ## Preguntas frecuentes
 

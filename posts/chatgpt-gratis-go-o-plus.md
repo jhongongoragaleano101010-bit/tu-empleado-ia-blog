@@ -86,7 +86,7 @@ Mi tono: cercano, amable, colombiano, sin exagerar.
 Cuando no sepas un dato, pregúntame en vez de inventarlo.
 ```
 
-Si quieres ver más usos, lee [cómo usar ChatGPT en tu negocio](/tu-empleado-ia-blog/blog/como-usar-chatgpt-en-tu-negocio/) y los [prompts para vender por WhatsApp](/tu-empleado-ia-blog/blog/prompts-para-vender-por-whatsapp/).
+Si quieres ver más usos, lee [cómo usar ChatGPT en tu negocio](/tu-empleado-ia-blog/blog/como-usar-chatgpt-en-tu-negocio/) y los [prompts para vender por WhatsApp](/tu-empleado-ia-blog/blog/prompts-para-vender-por-whatsapp/). Si estás buscando trabajo, la versión gratis también te sirve para [mejorar tu perfil de LinkedIn con ChatGPT](/tu-empleado-ia-blog/blog/perfil-de-linkedin-con-chatgpt/).
 
 ## Preguntas frecuentes
 
