@@ -13,7 +13,12 @@ Criterio (el mismo de Google Trends): búsquedas que se repiten cada año o crec
 | 2026-12-23 | portadas de matematicas | 10 | enero / 1 de febrero | página de matemáticas |
 | 2026-12-23 | portadas de sociales | 9 | enero / 1 de febrero | página de sociales |
 | 2026-12-23 | portadas de cuadernos aesthetic | 9 | enero / 25 de enero | página aesthetic |
-| 2026-12-23 | ideas para marcar cuadernos | 9 | enero / 1 de febrero | página de marcar cuadernos |
+| 2026-12-28 | marcados de cuadernos | 29 (era 17 en 2025) | 9 de enero, salta el 23 / 30 de enero, igual en 2025 y 2026 | así lo escribe la mayoría en Pinterest: usarla en la página y el kit de marcar cuadernos (hoy no la tienen) |
+| 2026-12-28 | ideas para marcar cuadernos | 9 (era 5 en 2025) | mediados de enero / 30 de enero, igual en 2025 y 2026 | página de marcar cuadernos |
+| 2026-12-28 | decoración de cuadernos | 10 (era 6 en 2025) | mediados de enero / 6 de febrero, en 2025 y 2026 | complemento del kit de cuadernos |
+| 2026-12-28 | plantilla de ahorro pesos colombianos | 5 (era 2 en 2025) | última semana de diciembre / 3 a 9 de enero, en 2025 y 2026 | plantillas de ahorro para imprimir; es para ya |
+| 2026-12-28 | horario de clases | 5 (era 6 en 2025) | 23 de enero / 6 de febrero, en 2025 y 2026 | horario para imprimir, extra del kit |
+| 2026-12-28 | postres para vender | 1 | todo el año, algo más en septiembre-octubre de 2025 y marzo-abril de 2026; sin temporada fija | guía de postres para vender; la más buscada de las frases "para vender" que se compararon |
 | 2026-12-23 | portadas para cuadernos | 9 | enero / 1 de febrero | en Pinterest es mejor "de cuadernos" |
 | 2026-12-25 | desayunos sorpresa | 7 | todo el año / Día de la Madre (10 de mayo) | guía de desayunos (ya publicada) |
 | 2026-12-23 | portadas de etica | 4 | enero / 1 de febrero | página de ética |
@@ -58,3 +63,19 @@ Pico de 2026, con "portadas de cuadernos" = 100 en cada columna (cálculo aproxi
 | portadas de tecnologia / de quimica | 3 / 3 | 3 / 2 (finales de enero) | pequeñas en los dos: páginas de apoyo |
 
 Las tendencias "en crecimiento" y "de temporada" de Pinterest del 22-dic eran casi todas de Navidad, uñas, peinados y vision board: descartadas.
+
+## Pinterest frente a Google (Colombia, 2026-12-28)
+
+Pico de 2026, con "portadas de cuadernos" = 100 en cada columna (cálculo aproximado). Google: últimos 5 años.
+
+| Frase | Pinterest | Google | Decisión |
+|---|---|---|---|
+| marcar cuadernos | 5 | 153 (pico última semana de enero, 5 años seguidos, bajando: en 2022 era más del triple que portadas) | la más fuerte en Google: dejarla en el título del artículo |
+| marcados de cuadernos | 29 | 57 (última semana de enero, 5 años seguidos) | fuerte en los dos: usarla en la imagen de Pinterest y dentro del texto |
+| decoración de cuadernos | 10 | 11 (última semana de enero, 5 años seguidos, bajando mucho) | pequeña en los dos: sección de apoyo |
+| horario de clases | 5 | 15 (última semana de enero, 5 años seguidos, estable) | mejor en Google: página de apoyo con horario para imprimir |
+| plantilla de ahorro | 5 (como "plantilla de ahorro pesos colombianos") | 10 (primera semana de enero, 3 años seguidos, bajando) | pequeña en los dos, pero con intención clara. En Google suben "plantilla de ahorro 5 millones" y "10 millones" |
+| postres para vender | 1 | menos de 3 | solo Pinterest, pequeña y constante. En Google suben "postres para vender en la calle fáciles" y "postres en vaso para vender" |
+| manualidades para vender | menos de 1 | 1 o menos | muy pequeña en los dos: no hacer guía solo por esta frase |
+
+Las tendencias "en crecimiento" y "de temporada" de Pinterest al 25-dic seguían siendo casi todas de Navidad, uñas, peinados y vision board: descartadas. Estas frases salieron de las "tendencias anuales".
