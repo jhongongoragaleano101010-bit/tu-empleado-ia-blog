@@ -157,3 +157,5 @@ No. El Ministerio dice que puedes comprarlos a medida que se necesiten, y la lis
 En tiendas de descuento como D1 los básicos salen mucho más baratos que las marcas de cadena. También sirven las ferias escolares, el centro de tu ciudad y las papelerías de barrio, que compiten por precio en enero.
 
 Esta semana haz el inventario con tu hijo y espera la lista antes de comprar. Con lo que ya tienes tachado, la salida a la papelería es una sola y mucho más corta.
+
+Para que el regreso a clases de 2028 no te coja sin plata, empieza ya el [reto de ahorro 2027 de 52 semanas](/tu-empleado-ia-blog/blog/reto-de-ahorro-52-semanas-2027/).

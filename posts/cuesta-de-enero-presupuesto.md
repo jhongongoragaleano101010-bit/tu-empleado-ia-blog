@@ -128,3 +128,5 @@ Una referencia común es no pasar del 30% del ingreso neto en cuotas. Entre el 4
 ## Haz la lista hoy
 
 Saca 20 minutos hoy, llena la tabla de pagos de enero y calcula tu brecha. Con ese número claro, la prima deja de desaparecer y febrero llega sin deudas nuevas.
+
+Y para que en diciembre de 2027 no te pase lo mismo, arranca el [reto de ahorro de las 52 semanas con plantilla en pesos](/tu-empleado-ia-blog/blog/reto-de-ahorro-52-semanas-2027/): en enero solo te pide $15.000.

@@ -144,3 +144,5 @@ Saca el costo directo (insumos y empaque por unidad) y divídelo entre (1 − el
 Para el día a día no: con un cuaderno o una hoja de cálculo basta. Para impuestos, facturación electrónica o temas legales sí conviene un contador.
 
 Empieza hoy con el cuaderno de caja y no hagas nada más durante dos semanas. Cuando ya sea costumbre, saca el costo de tus cinco productos principales y arma el flujo de las próximas cuatro semanas.
+
+Si quieres guardar una parte de la ganancia cada semana, el [reto de ahorro de 52 semanas en pesos colombianos](/tu-empleado-ia-blog/blog/reto-de-ahorro-52-semanas-2027/) te da montos y fechas para todo 2027.
