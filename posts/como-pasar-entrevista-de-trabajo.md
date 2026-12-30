@@ -19,7 +19,7 @@ Lo que define una entrevista pasa antes de sentarte. Haz esto la noche anterior:
 - Averigua qué vende la empresa y a quién. Si te llamó una temporal, pregunta para qué empresa es el cargo.
 - Lee su página web y sus redes: ahí están sus valores. Úsalos en tus respuestas.
 - Relee la oferta y subraya los 3 requisitos más importantes. Prepara un ejemplo tuyo para cada uno.
-- Relee tu hoja de vida: te van a preguntar por lo que escribiste.
+- Relee tu hoja de vida: te van a preguntar por lo que escribiste. Si es tu primer empleo, aquí está cómo hacer una [hoja de vida sin experiencia con ChatGPT](/tu-empleado-ia-blog/blog/hoja-de-vida-sin-experiencia-con-chatgpt/).
 - Busca en portales de empleo cuánto pagan por cargos parecidos en tu ciudad.
 
 La asesora Vicky Oliver, citada por [El Tiempo](https://www.eltiempo.com/economia/finanzas-personales/entrevista-de-trabajo-preguntas-comunes-y-como-responderlas-segun-harvard-813681) a partir de una publicación de Harvard, recomienda justo eso: repasar tu hoja de vida y la información de la empresa, y responder con experiencias concretas.

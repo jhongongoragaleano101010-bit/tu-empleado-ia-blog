@@ -139,7 +139,7 @@ Sobre el marco verde: con la opción "todos los miembros" aparece en tu foto; co
 
 ## Lo que sigue después del perfil
 
-Un perfil bueno te consigue la llamada; la entrevista la ganas tú. Prepárate con estas [preguntas y respuestas para pasar la entrevista de trabajo](/tu-empleado-ia-blog/blog/como-pasar-entrevista-de-trabajo/). Si la vacante pide inglés, usa este [plan de 30 días para aprender inglés con ChatGPT](/tu-empleado-ia-blog/blog/aprender-ingles-con-chatgpt/). Y si no sabes si te alcanza con la versión gratis, mira [qué cambia entre ChatGPT gratis, Go y Plus](/tu-empleado-ia-blog/blog/chatgpt-gratis-go-o-plus/).
+Si todavía no tienes la hoja de vida, arma primero tu [hoja de vida sin experiencia con ChatGPT](/tu-empleado-ia-blog/blog/hoja-de-vida-sin-experiencia-con-chatgpt/) con los mismos datos. Un perfil bueno te consigue la llamada; la entrevista la ganas tú. Prepárate con estas [preguntas y respuestas para pasar la entrevista de trabajo](/tu-empleado-ia-blog/blog/como-pasar-entrevista-de-trabajo/). Si la vacante pide inglés, usa este [plan de 30 días para aprender inglés con ChatGPT](/tu-empleado-ia-blog/blog/aprender-ingles-con-chatgpt/). Y si no sabes si te alcanza con la versión gratis, mira [qué cambia entre ChatGPT gratis, Go y Plus](/tu-empleado-ia-blog/blog/chatgpt-gratis-go-o-plus/).
 
 Plan para esta semana: hoy los prompts 1 a 3, mañana experiencia y palabras clave, pasado mañana 5 invitaciones a reclutadores de tu sector. Una hora diaria y llegas a enero con el perfil listo.
 
