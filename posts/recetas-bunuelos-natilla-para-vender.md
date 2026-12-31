@@ -121,6 +121,8 @@ Si quieres más ideas de mensajes para esta temporada, mira estos [prompts para 
 
 Y el error de negocio más caro: el 23 de diciembre te cancelan un pedido y te quedas con 60 buñuelos. El anticipo te salva de eso.
 
+Pasada la Navidad, los clientes que te compraron buñuelos te pueden seguir comprando todo el año: mira estas [3 recetas de postres en vaso para vender con costos](/tu-empleado-ia-blog/blog/postres-en-vaso-para-vender/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuántos buñuelos salen de una libra de fécula?
