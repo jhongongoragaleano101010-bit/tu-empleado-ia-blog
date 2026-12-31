@@ -26,7 +26,11 @@ Criterio (el mismo de Google Trends): búsquedas que se repiten cada año o crec
 | 2026-12-25 | tipos de letras / titulos bonitos | 8 / 6 aprox. | mediados de enero / comienzos de febrero, igual en 2025 y 2026 | acompañan a letras bonitas |
 | 2026-12-23 | amor y amistad | 42 | septiembre / 20 de septiembre | guía de temporada, publicar en julio |
 | 2026-12-23 | dia del padre | 22 | junio / 14 de junio | guía de temporada, publicar en abril |
-| 2026-12-23 | decoracion de cumpleaños | 13 | todo el año | por estudiar |
+| 2026-12-31 | decoracion de cumpleaños | 12 (igual en 2025) | todo el año, más de abril a octubre / junio-julio; lo más bajo es diciembre y enero | decorar cumpleaños en casa o para vender; la más pareja del año, sin afán |
+| 2026-12-31 | cartas para novio | 11 (era 12 en 2025) | semana de San Valentín / 16 de febrero, en 2025 y 2026; el resto del año se mantiene en 5 a 8 | plantillas de cartas para imprimir; publicar en enero |
+| 2026-12-31 | cartas de amor | 7 (igual en 2025) | semana de San Valentín / 16 de febrero, en 2025 y 2026; repite en septiembre | va en la misma guía de cartas |
+| 2026-12-31 | manualidades | 9 (era 6 en 2025) | todo el año / mayo-junio | muy general: usarla con un tema concreto (Día de la Madre) |
+| 2026-12-31 | arreglos florales | 2 | todo el año / 11 de mayo, en 2025 y 2026 | complemento de Día de la Madre |
 | 2026-12-23 | dibujos para colorear | 6 | todo el año | mucha competencia gratis |
 | 2026-12-25 | día de la mujer | 49 | semana del 8 de marzo, en 2025 y 2026 (en 2026 más del doble que en 2025) | detalles y desayunos para vender ese día; publicar en enero |
 | 2026-12-25 | san valentin | 10 | segunda semana de febrero / 14 de febrero, en 2025 y 2026 (bajó de 14 a 9) | detalles para vender; publicar en enero |
@@ -79,3 +83,18 @@ Pico de 2026, con "portadas de cuadernos" = 100 en cada columna (cálculo aproxi
 | manualidades para vender | menos de 1 | 1 o menos | muy pequeña en los dos: no hacer guía solo por esta frase |
 
 Las tendencias "en crecimiento" y "de temporada" de Pinterest al 25-dic seguían siendo casi todas de Navidad, uñas, peinados y vision board: descartadas. Estas frases salieron de las "tendencias anuales".
+
+## Pinterest frente a Google (Colombia, 2026-12-31)
+
+Pico de 2026, con "portadas de cuadernos" = 100 en cada columna (cálculo aproximado). Google: últimos 5 años.
+
+| Frase | Pinterest | Google | Decisión |
+|---|---|---|---|
+| cartas de amor | 7 | 11 (pico en Amor y Amistad, mediados de septiembre, y otro menor de 7 la semana del 8 al 14 de febrero, 5 años seguidos, bajando) | pareja en los dos y con dos temporadas al año: usarla en el título de Google |
+| cartas para novio | 11 | 2 | solo Pinterest: usarla en la imagen |
+| decoracion de cumpleaños | 12 | 9 (primeros meses del año, muy pareja, bajando: en 2022 llegaba a 28) | parecida en los dos, sin temporada: sirve en cualquier mes |
+| manualidades | 9 | 30 (pico primera semana de mayo, por el Día de la Madre, 5 años seguidos, bajando) | más fuerte en Google. Tema: manualidades para el Día de la Madre, publicar en marzo |
+
+"detalles para novio", "loncheras para niños", "planeador" y "decoracion san valentin" dan 0 en Pinterest; "regalos para novio", "regreso a clases", "detalles dia de la mujer", "cartelera dia de la mujer" y "fresas con crema" dan 1: descartadas como frase principal.
+
+Las tendencias "en crecimiento" y "de temporada" de Pinterest al 28-dic siguen siendo casi todas de Navidad, uñas, peinados y vision board. "portadas de cuadernos" y "letras bonitas" siguen entre las tendencias anuales principales.
