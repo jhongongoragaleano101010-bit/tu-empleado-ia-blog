@@ -54,7 +54,7 @@ Total del mes que salió: =SUMA(D:D)
 Retiros del dueño: =SUMAR.SI(B:B;"Retiro del dueño";D:D)
 ```
 
-En Colombia Excel y Sheets suelen separar con punto y coma. Si la fórmula te sale con error, cambia los `;` por comas.
+En Colombia Excel y Sheets suelen separar con punto y coma. Si la fórmula te sale con error, cambia los `;` por comas. Si necesitas otra fórmula (inventario, fiados atrasados, precios), aquí tienes [8 prompts para pedir fórmulas de Excel con ChatGPT](/tu-empleado-ia-blog/blog/formulas-de-excel-con-chatgpt/).
 
 Tres reglas para que cuadre:
 

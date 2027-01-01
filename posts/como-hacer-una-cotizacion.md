@@ -127,7 +127,7 @@ renglones. Menciona el total, hasta cuándo es válida y termina con una
 pregunta fácil de responder.
 ```
 
-Si vendes mucho por chat, complementa con estos [prompts para vender por WhatsApp con ChatGPT](/tu-empleado-ia-blog/blog/prompts-para-vender-por-whatsapp/) y con esta guía para [usar ChatGPT en tu negocio paso a paso](/tu-empleado-ia-blog/blog/como-usar-chatgpt-en-tu-negocio/).
+Si vendes mucho por chat, complementa con estos [prompts para vender por WhatsApp con ChatGPT](/tu-empleado-ia-blog/blog/prompts-para-vender-por-whatsapp/) y con esta guía para [usar ChatGPT en tu negocio paso a paso](/tu-empleado-ia-blog/blog/como-usar-chatgpt-en-tu-negocio/). Si armas la cotización en Excel, puedes pedirle a ChatGPT las [fórmulas de Excel para totales y precios](/tu-empleado-ia-blog/blog/formulas-de-excel-con-chatgpt/).
 
 ## Mensajes de seguimiento listos para copiar
 
